@@ -1,0 +1,4442 @@
+[
+  {
+    "id": 1,
+    "name": "Bulbasaur",
+    "genus": "Seed Pokémon",
+    "types": [
+      "Grass",
+      "Poison"
+    ],
+    "short_lore": "A strange seed was planted on its back at birth. The plant sprouts and grows with this Pokémon.",
+    "evolutions": [
+      {
+        "id": 1,
+        "name": "Bulbasaur",
+        "stage": 1,
+        "trigger": "Base"
+      },
+      {
+        "id": 2,
+        "name": "Ivysaur",
+        "stage": 2,
+        "trigger": "Lv. 16"
+      },
+      {
+        "id": 3,
+        "name": "Venusaur",
+        "stage": 3,
+        "trigger": "Lv. 32"
+      }
+    ],
+    "weaknesses": [
+      "Fire",
+      "Ice",
+      "Flying",
+      "Psychic"
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Ivysaur",
+    "genus": "Seed Pokémon",
+    "types": [
+      "Grass",
+      "Poison"
+    ],
+    "short_lore": "When the bulb on its back grows large, it appears to lose the ability to stand on its hind legs.",
+    "evolutions": [
+      {
+        "id": 1,
+        "name": "Bulbasaur",
+        "stage": 1,
+        "trigger": "Base"
+      },
+      {
+        "id": 2,
+        "name": "Ivysaur",
+        "stage": 2,
+        "trigger": "Lv. 16"
+      },
+      {
+        "id": 3,
+        "name": "Venusaur",
+        "stage": 3,
+        "trigger": "Lv. 32"
+      }
+    ],
+    "weaknesses": [
+      "Fire",
+      "Ice",
+      "Flying",
+      "Psychic"
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Venusaur",
+    "genus": "Seed Pokémon",
+    "types": [
+      "Grass",
+      "Poison"
+    ],
+    "short_lore": "The plant blooms when it is absorbing solar energy. It stays on the move to seek sunlight.",
+    "evolutions": [
+      {
+        "id": 1,
+        "name": "Bulbasaur",
+        "stage": 1,
+        "trigger": "Base"
+      },
+      {
+        "id": 2,
+        "name": "Ivysaur",
+        "stage": 2,
+        "trigger": "Lv. 16"
+      },
+      {
+        "id": 3,
+        "name": "Venusaur",
+        "stage": 3,
+        "trigger": "Lv. 32"
+      }
+    ],
+    "weaknesses": [
+      "Fire",
+      "Ice",
+      "Flying",
+      "Psychic"
+    ]
+  },
+  {
+    "id": 4,
+    "name": "Charmander",
+    "genus": "Lizard Pokémon",
+    "types": [
+      "Fire"
+    ],
+    "short_lore": "Obviously prefers hot places. When it rains, steam is said to spout from the tip of its tail.",
+    "evolutions": [
+      {
+        "id": 4,
+        "name": "Charmander",
+        "stage": 1,
+        "trigger": "Base"
+      },
+      {
+        "id": 5,
+        "name": "Charmeleon",
+        "stage": 2,
+        "trigger": "Lv. 16"
+      },
+      {
+        "id": 6,
+        "name": "Charizard",
+        "stage": 3,
+        "trigger": "Lv. 36"
+      }
+    ],
+    "weaknesses": [
+      "Water",
+      "Ground",
+      "Rock"
+    ]
+  },
+  {
+    "id": 5,
+    "name": "Charmeleon",
+    "genus": "Flame Pokémon",
+    "types": [
+      "Fire"
+    ],
+    "short_lore": "When it swings its burning tail, it elevates the temperature to unbearably high levels.",
+    "evolutions": [
+      {
+        "id": 4,
+        "name": "Charmander",
+        "stage": 1,
+        "trigger": "Base"
+      },
+      {
+        "id": 5,
+        "name": "Charmeleon",
+        "stage": 2,
+        "trigger": "Lv. 16"
+      },
+      {
+        "id": 6,
+        "name": "Charizard",
+        "stage": 3,
+        "trigger": "Lv. 36"
+      }
+    ],
+    "weaknesses": [
+      "Water",
+      "Ground",
+      "Rock"
+    ]
+  },
+  {
+    "id": 6,
+    "name": "Charizard",
+    "genus": "Flame Pokémon",
+    "types": [
+      "Fire",
+      "Flying"
+    ],
+    "short_lore": "Spits fire that is hot enough to melt boulders. Known to cause forest fires unintentionally.",
+    "evolutions": [
+      {
+        "id": 4,
+        "name": "Charmander",
+        "stage": 1,
+        "trigger": "Base"
+      },
+      {
+        "id": 5,
+        "name": "Charmeleon",
+        "stage": 2,
+        "trigger": "Lv. 16"
+      },
+      {
+        "id": 6,
+        "name": "Charizard",
+        "stage": 3,
+        "trigger": "Lv. 36"
+      }
+    ],
+    "weaknesses": [
+      "Water",
+      "Electric",
+      "Rock"
+    ]
+  },
+  {
+    "id": 7,
+    "name": "Squirtle",
+    "genus": "Tiny Turtle Pokémon",
+    "types": [
+      "Water"
+    ],
+    "short_lore": "After birth, its back swells and hardens into a shell. Powerfully sprays foam from its mouth.",
+    "evolutions": [
+      {
+        "id": 7,
+        "name": "Squirtle",
+        "stage": 1,
+        "trigger": "Base"
+      },
+      {
+        "id": 8,
+        "name": "Wartortle",
+        "stage": 2,
+        "trigger": "Lv. 16"
+      },
+      {
+        "id": 9,
+        "name": "Blastoise",
+        "stage": 3,
+        "trigger": "Lv. 36"
+      }
+    ],
+    "weaknesses": [
+      "Electric",
+      "Grass"
+    ]
+  },
+  {
+    "id": 8,
+    "name": "Wartortle",
+    "genus": "Turtle Pokémon",
+    "types": [
+      "Water"
+    ],
+    "short_lore": "Often hides in water to stalk unwary prey. For swimming fast, it moves its ears to maintain balance.",
+    "evolutions": [
+      {
+        "id": 7,
+        "name": "Squirtle",
+        "stage": 1,
+        "trigger": "Base"
+      },
+      {
+        "id": 8,
+        "name": "Wartortle",
+        "stage": 2,
+        "trigger": "Lv. 16"
+      },
+      {
+        "id": 9,
+        "name": "Blastoise",
+        "stage": 3,
+        "trigger": "Lv. 36"
+      }
+    ],
+    "weaknesses": [
+      "Electric",
+      "Grass"
+    ]
+  },
+  {
+    "id": 9,
+    "name": "Blastoise",
+    "genus": "Shellfish Pokémon",
+    "types": [
+      "Water"
+    ],
+    "short_lore": "A brutal Pokémon with pressurized water jets on its shell. They are used for high-speed tackles.",
+    "evolutions": [
+      {
+        "id": 7,
+        "name": "Squirtle",
+        "stage": 1,
+        "trigger": "Base"
+      },
+      {
+        "id": 8,
+        "name": "Wartortle",
+        "stage": 2,
+        "trigger": "Lv. 16"
+      },
+      {
+        "id": 9,
+        "name": "Blastoise",
+        "stage": 3,
+        "trigger": "Lv. 36"
+      }
+    ],
+    "weaknesses": [
+      "Electric",
+      "Grass"
+    ]
+  },
+  {
+    "id": 10,
+    "name": "Caterpie",
+    "genus": "Worm Pokémon",
+    "types": [
+      "Bug"
+    ],
+    "short_lore": "Its short feet are tipped with suction pads that enable it to tirelessly climb slopes and walls.",
+    "evolutions": [
+      {
+        "id": 10,
+        "name": "Caterpie",
+        "stage": 1,
+        "trigger": "Base"
+      },
+      {
+        "id": 11,
+        "name": "Metapod",
+        "stage": 2,
+        "trigger": "Lv. 7"
+      },
+      {
+        "id": 12,
+        "name": "Butterfree",
+        "stage": 3,
+        "trigger": "Lv. 10"
+      }
+    ],
+    "weaknesses": [
+      "Fire",
+      "Flying",
+      "Rock"
+    ]
+  },
+  {
+    "id": 11,
+    "name": "Metapod",
+    "genus": "Cocoon Pokémon",
+    "types": [
+      "Bug"
+    ],
+    "short_lore": "This Pokémon is vulnerable to attack while its shell is soft, exposing its weak and tender body.",
+    "evolutions": [
+      {
+        "id": 10,
+        "name": "Caterpie",
+        "stage": 1,
+        "trigger": "Base"
+      },
+      {
+        "id": 11,
+        "name": "Metapod",
+        "stage": 2,
+        "trigger": "Lv. 7"
+      },
+      {
+        "id": 12,
+        "name": "Butterfree",
+        "stage": 3,
+        "trigger": "Lv. 10"
+      }
+    ],
+    "weaknesses": [
+      "Fire",
+      "Flying",
+      "Rock"
+    ]
+  },
+  {
+    "id": 12,
+    "name": "Butterfree",
+    "genus": "Butterfly Pokémon",
+    "types": [
+      "Bug",
+      "Flying"
+    ],
+    "short_lore": "In battle, it flaps its wings at high speed to release highly toxic dust into the air.",
+    "evolutions": [
+      {
+        "id": 10,
+        "name": "Caterpie",
+        "stage": 1,
+        "trigger": "Base"
+      },
+      {
+        "id": 11,
+        "name": "Metapod",
+        "stage": 2,
+        "trigger": "Lv. 7"
+      },
+      {
+        "id": 12,
+        "name": "Butterfree",
+        "stage": 3,
+        "trigger": "Lv. 10"
+      }
+    ],
+    "weaknesses": [
+      "Fire",
+      "Electric",
+      "Ice",
+      "Flying",
+      "Rock"
+    ]
+  },
+  {
+    "id": 13,
+    "name": "Weedle",
+    "genus": "Hairy Bug Pokémon",
+    "types": [
+      "Bug",
+      "Poison"
+    ],
+    "short_lore": "Often found in forests, eating leaves. It has a sharp venomous stinger on its head.",
+    "evolutions": [
+      {
+        "id": 13,
+        "name": "Weedle",
+        "stage": 1,
+        "trigger": "Base"
+      },
+      {
+        "id": 14,
+        "name": "Kakuna",
+        "stage": 2,
+        "trigger": "Lv. 7"
+      },
+      {
+        "id": 15,
+        "name": "Beedrill",
+        "stage": 3,
+        "trigger": "Lv. 10"
+      }
+    ],
+    "weaknesses": [
+      "Fire",
+      "Flying",
+      "Psychic",
+      "Rock"
+    ]
+  },
+  {
+    "id": 14,
+    "name": "Kakuna",
+    "genus": "Cocoon Pokémon",
+    "types": [
+      "Bug",
+      "Poison"
+    ],
+    "short_lore": "Almost incapable of moving, this Pokémon can only harden its shell to protect itself from predators.",
+    "evolutions": [
+      {
+        "id": 13,
+        "name": "Weedle",
+        "stage": 1,
+        "trigger": "Base"
+      },
+      {
+        "id": 14,
+        "name": "Kakuna",
+        "stage": 2,
+        "trigger": "Lv. 7"
+      },
+      {
+        "id": 15,
+        "name": "Beedrill",
+        "stage": 3,
+        "trigger": "Lv. 10"
+      }
+    ],
+    "weaknesses": [
+      "Fire",
+      "Flying",
+      "Psychic",
+      "Rock"
+    ]
+  },
+  {
+    "id": 15,
+    "name": "Beedrill",
+    "genus": "Poison Bee Pokémon",
+    "types": [
+      "Bug",
+      "Poison"
+    ],
+    "short_lore": "Flies at high speed and attacks using its large venomous stingers on its forelegs and tail.",
+    "evolutions": [
+      {
+        "id": 13,
+        "name": "Weedle",
+        "stage": 1,
+        "trigger": "Base"
+      },
+      {
+        "id": 14,
+        "name": "Kakuna",
+        "stage": 2,
+        "trigger": "Lv. 7"
+      },
+      {
+        "id": 15,
+        "name": "Beedrill",
+        "stage": 3,
+        "trigger": "Lv. 10"
+      }
+    ],
+    "weaknesses": [
+      "Fire",
+      "Flying",
+      "Psychic",
+      "Rock"
+    ]
+  },
+  {
+    "id": 16,
+    "name": "Pidgey",
+    "genus": "Tiny Bird Pokémon",
+    "types": [
+      "Normal",
+      "Flying"
+    ],
+    "short_lore": "A common sight in forests and woods. It flaps its wings at ground level to kick up blinding sand.",
+    "evolutions": [
+      {
+        "id": 16,
+        "name": "Pidgey",
+        "stage": 1,
+        "trigger": "Base"
+      },
+      {
+        "id": 17,
+        "name": "Pidgeotto",
+        "stage": 2,
+        "trigger": "Lv. 18"
+      },
+      {
+        "id": 18,
+        "name": "Pidgeot",
+        "stage": 3,
+        "trigger": "Lv. 36"
+      }
+    ],
+    "weaknesses": [
+      "Electric",
+      "Ice",
+      "Rock"
+    ]
+  },
+  {
+    "id": 17,
+    "name": "Pidgeotto",
+    "genus": "Bird Pokémon",
+    "types": [
+      "Normal",
+      "Flying"
+    ],
+    "short_lore": "Very protective of its sprawling territorial area, this Pokémon will fiercely peck at any intruder.",
+    "evolutions": [
+      {
+        "id": 16,
+        "name": "Pidgey",
+        "stage": 1,
+        "trigger": "Base"
+      },
+      {
+        "id": 17,
+        "name": "Pidgeotto",
+        "stage": 2,
+        "trigger": "Lv. 18"
+      },
+      {
+        "id": 18,
+        "name": "Pidgeot",
+        "stage": 3,
+        "trigger": "Lv. 36"
+      }
+    ],
+    "weaknesses": [
+      "Electric",
+      "Ice",
+      "Rock"
+    ]
+  },
+  {
+    "id": 18,
+    "name": "Pidgeot",
+    "genus": "Bird Pokémon",
+    "types": [
+      "Normal",
+      "Flying"
+    ],
+    "short_lore": "When hunting, it skims the surface of water at high speed to pick off unwary prey such as Magikarp.",
+    "evolutions": [
+      {
+        "id": 16,
+        "name": "Pidgey",
+        "stage": 1,
+        "trigger": "Base"
+      },
+      {
+        "id": 17,
+        "name": "Pidgeotto",
+        "stage": 2,
+        "trigger": "Lv. 18"
+      },
+      {
+        "id": 18,
+        "name": "Pidgeot",
+        "stage": 3,
+        "trigger": "Lv. 36"
+      }
+    ],
+    "weaknesses": [
+      "Electric",
+      "Ice",
+      "Rock"
+    ]
+  },
+  {
+    "id": 19,
+    "name": "Rattata",
+    "genus": "Mouse Pokémon",
+    "types": [
+      "Normal"
+    ],
+    "short_lore": "Bites anything when it attacks. Small and very quick, it is a common sight in many places.",
+    "evolutions": [
+      {
+        "id": 19,
+        "name": "Rattata",
+        "stage": 1,
+        "trigger": "Base"
+      },
+      {
+        "id": 20,
+        "name": "Raticate",
+        "stage": 2,
+        "trigger": "Lv. 20"
+      }
+    ],
+    "weaknesses": [
+      "Fighting"
+    ]
+  },
+  {
+    "id": 20,
+    "name": "Raticate",
+    "genus": "Mouse Pokémon",
+    "types": [
+      "Normal"
+    ],
+    "short_lore": "It uses its whiskers to maintain its balance. It apparently slows down if they are cut off.",
+    "evolutions": [
+      {
+        "id": 19,
+        "name": "Rattata",
+        "stage": 1,
+        "trigger": "Base"
+      },
+      {
+        "id": 20,
+        "name": "Raticate",
+        "stage": 2,
+        "trigger": "Lv. 20"
+      }
+    ],
+    "weaknesses": [
+      "Fighting"
+    ]
+  },
+  {
+    "id": 21,
+    "name": "Spearow",
+    "genus": "Tiny Bird Pokémon",
+    "types": [
+      "Normal",
+      "Flying"
+    ],
+    "short_lore": "Eats bugs in grassy areas. It has to flap its short wings at high speed to stay airborne.",
+    "evolutions": [
+      {
+        "id": 21,
+        "name": "Spearow",
+        "stage": 1,
+        "trigger": "Base"
+      },
+      {
+        "id": 22,
+        "name": "Fearow",
+        "stage": 2,
+        "trigger": "Lv. 20"
+      }
+    ],
+    "weaknesses": [
+      "Electric",
+      "Ice",
+      "Rock"
+    ]
+  },
+  {
+    "id": 22,
+    "name": "Fearow",
+    "genus": "Beak Pokémon",
+    "types": [
+      "Normal",
+      "Flying"
+    ],
+    "short_lore": "With its huge and magnificent wings, it can keep aloft without ever having to land for rest.",
+    "evolutions": [
+      {
+        "id": 21,
+        "name": "Spearow",
+        "stage": 1,
+        "trigger": "Base"
+      },
+      {
+        "id": 22,
+        "name": "Fearow",
+        "stage": 2,
+        "trigger": "Lv. 20"
+      }
+    ],
+    "weaknesses": [
+      "Electric",
+      "Ice",
+      "Rock"
+    ]
+  },
+  {
+    "id": 23,
+    "name": "Ekans",
+    "genus": "Snake Pokémon",
+    "types": [
+      "Poison"
+    ],
+    "short_lore": "Moves silently and stealthily. Eats the eggs of birds, such as Pidgey and Spearow, whole.",
+    "evolutions": [
+      {
+        "id": 23,
+        "name": "Ekans",
+        "stage": 1,
+        "trigger": "Base"
+      },
+      {
+        "id": 24,
+        "name": "Arbok",
+        "stage": 2,
+        "trigger": "Lv. 22"
+      }
+    ],
+    "weaknesses": [
+      "Ground",
+      "Psychic"
+    ]
+  },
+  {
+    "id": 24,
+    "name": "Arbok",
+    "genus": "Cobra Pokémon",
+    "types": [
+      "Poison"
+    ],
+    "short_lore": "It is rumored that the ferocious warning markings on its belly differ from area to area.",
+    "evolutions": [
+      {
+        "id": 23,
+        "name": "Ekans",
+        "stage": 1,
+        "trigger": "Base"
+      },
+      {
+        "id": 24,
+        "name": "Arbok",
+        "stage": 2,
+        "trigger": "Lv. 22"
+      }
+    ],
+    "weaknesses": [
+      "Ground",
+      "Psychic"
+    ]
+  },
+  {
+    "id": 25,
+    "name": "Pikachu",
+    "genus": "Mouse Pokémon",
+    "types": [
+      "Electric"
+    ],
+    "short_lore": "When several of these Pokémon gather, their electricity could build and cause lightning storms.",
+    "evolutions": [
+      {
+        "id": 25,
+        "name": "Pikachu",
+        "stage": 1,
+        "trigger": "Base"
+      },
+      {
+        "id": 26,
+        "name": "Raichu",
+        "stage": 2,
+        "trigger": "Thunder Stone"
+      }
+    ],
+    "weaknesses": [
+      "Ground"
+    ]
+  },
+  {
+    "id": 26,
+    "name": "Raichu",
+    "genus": "Mouse Pokémon",
+    "types": [
+      "Electric"
+    ],
+    "short_lore": "Its long tail serves as a ground to protect itself from its own high-voltage power.",
+    "evolutions": [
+      {
+        "id": 25,
+        "name": "Pikachu",
+        "stage": 1,
+        "trigger": "Base"
+      },
+      {
+        "id": 26,
+        "name": "Raichu",
+        "stage": 2,
+        "trigger": "Thunder Stone"
+      }
+    ],
+    "weaknesses": [
+      "Ground"
+    ]
+  },
+  {
+    "id": 27,
+    "name": "Sandshrew",
+    "genus": "Mouse Pokémon",
+    "types": [
+      "Ground"
+    ],
+    "short_lore": "Burrows deep underground in arid locations far from water. It only emerges to hunt for food.",
+    "evolutions": [
+      {
+        "id": 27,
+        "name": "Sandshrew",
+        "stage": 1,
+        "trigger": "Base"
+      },
+      {
+        "id": 28,
+        "name": "Sandslash",
+        "stage": 2,
+        "trigger": "Lv. 22"
+      }
+    ],
+    "weaknesses": [
+      "Water",
+      "Grass",
+      "Ice"
+    ]
+  },
+  {
+    "id": 28,
+    "name": "Sandslash",
+    "genus": "Mouse Pokémon",
+    "types": [
+      "Ground"
+    ],
+    "short_lore": "Curls up into a spiny ball when threatened. It can roll while curled up to attack or escape.",
+    "evolutions": [
+      {
+        "id": 27,
+        "name": "Sandshrew",
+        "stage": 1,
+        "trigger": "Base"
+      },
+      {
+        "id": 28,
+        "name": "Sandslash",
+        "stage": 2,
+        "trigger": "Lv. 22"
+      }
+    ],
+    "weaknesses": [
+      "Water",
+      "Grass",
+      "Ice"
+    ]
+  },
+  {
+    "id": 29,
+    "name": "Nidoran♀",
+    "genus": "Poison Pin Pokémon",
+    "types": [
+      "Poison"
+    ],
+    "short_lore": "Although small, its venomous barbs render this Pokémon dangerous. The female has smaller horns.",
+    "evolutions": [
+      {
+        "id": 29,
+        "name": "Nidoran♀",
+        "stage": 1,
+        "trigger": "Base"
+      },
+      {
+        "id": 30,
+        "name": "Nidorina",
+        "stage": 2,
+        "trigger": "Lv. 16"
+      },
+      {
+        "id": 31,
+        "name": "Nidoqueen",
+        "stage": 3,
+        "trigger": "Moon Stone"
+      }
+    ],
+    "weaknesses": [
+      "Ground",
+      "Psychic"
+    ]
+  },
+  {
+    "id": 30,
+    "name": "Nidorina",
+    "genus": "Poison Pin Pokémon",
+    "types": [
+      "Poison"
+    ],
+    "short_lore": "The female's horn develops slowly. Prefers physical attacks such as clawing and biting.",
+    "evolutions": [
+      {
+        "id": 29,
+        "name": "Nidoran♀",
+        "stage": 1,
+        "trigger": "Base"
+      },
+      {
+        "id": 30,
+        "name": "Nidorina",
+        "stage": 2,
+        "trigger": "Lv. 16"
+      },
+      {
+        "id": 31,
+        "name": "Nidoqueen",
+        "stage": 3,
+        "trigger": "Moon Stone"
+      }
+    ],
+    "weaknesses": [
+      "Ground",
+      "Psychic"
+    ]
+  },
+  {
+    "id": 31,
+    "name": "Nidoqueen",
+    "genus": "Drill Pokémon",
+    "types": [
+      "Poison",
+      "Ground"
+    ],
+    "short_lore": "Its hard scales provide strong protection. It uses its hefty bulk to execute powerful moves.",
+    "evolutions": [
+      {
+        "id": 29,
+        "name": "Nidoran♀",
+        "stage": 1,
+        "trigger": "Base"
+      },
+      {
+        "id": 30,
+        "name": "Nidorina",
+        "stage": 2,
+        "trigger": "Lv. 16"
+      },
+      {
+        "id": 31,
+        "name": "Nidoqueen",
+        "stage": 3,
+        "trigger": "Moon Stone"
+      }
+    ],
+    "weaknesses": [
+      "Water",
+      "Ice",
+      "Ground",
+      "Psychic"
+    ]
+  },
+  {
+    "id": 32,
+    "name": "Nidoran♂",
+    "genus": "Poison Pin Pokémon",
+    "types": [
+      "Poison"
+    ],
+    "short_lore": "Stiffens its ears to sense danger. The larger its horns, the more powerful its secreted venom.",
+    "evolutions": [
+      {
+        "id": 32,
+        "name": "Nidoran♂",
+        "stage": 1,
+        "trigger": "Base"
+      },
+      {
+        "id": 33,
+        "name": "Nidorino",
+        "stage": 2,
+        "trigger": "Lv. 16"
+      },
+      {
+        "id": 34,
+        "name": "Nidoking",
+        "stage": 3,
+        "trigger": "Moon Stone"
+      }
+    ],
+    "weaknesses": [
+      "Ground",
+      "Psychic"
+    ]
+  },
+  {
+    "id": 33,
+    "name": "Nidorino",
+    "genus": "Poison Pin Pokémon",
+    "types": [
+      "Poison"
+    ],
+    "short_lore": "An aggressive Pokémon that is quick to attack. The horn on its head secretes a powerful venom.",
+    "evolutions": [
+      {
+        "id": 32,
+        "name": "Nidoran♂",
+        "stage": 1,
+        "trigger": "Base"
+      },
+      {
+        "id": 33,
+        "name": "Nidorino",
+        "stage": 2,
+        "trigger": "Lv. 16"
+      },
+      {
+        "id": 34,
+        "name": "Nidoking",
+        "stage": 3,
+        "trigger": "Moon Stone"
+      }
+    ],
+    "weaknesses": [
+      "Ground",
+      "Psychic"
+    ]
+  },
+  {
+    "id": 34,
+    "name": "Nidoking",
+    "genus": "Drill Pokémon",
+    "types": [
+      "Poison",
+      "Ground"
+    ],
+    "short_lore": "It uses its powerful tail in battle to smash, constrict, then break the prey's bones.",
+    "evolutions": [
+      {
+        "id": 32,
+        "name": "Nidoran♂",
+        "stage": 1,
+        "trigger": "Base"
+      },
+      {
+        "id": 33,
+        "name": "Nidorino",
+        "stage": 2,
+        "trigger": "Lv. 16"
+      },
+      {
+        "id": 34,
+        "name": "Nidoking",
+        "stage": 3,
+        "trigger": "Moon Stone"
+      }
+    ],
+    "weaknesses": [
+      "Water",
+      "Ice",
+      "Ground",
+      "Psychic"
+    ]
+  },
+  {
+    "id": 35,
+    "name": "Clefairy",
+    "genus": "Fairy Pokémon",
+    "types": [
+      "Normal"
+    ],
+    "short_lore": "Its magical and cute appeal has many admirers. It is rare and found only in certain areas.",
+    "evolutions": [
+      {
+        "id": 35,
+        "name": "Clefairy",
+        "stage": 1,
+        "trigger": "Base"
+      },
+      {
+        "id": 36,
+        "name": "Clefable",
+        "stage": 2,
+        "trigger": "Moon Stone"
+      }
+    ],
+    "weaknesses": [
+      "Fighting"
+    ]
+  },
+  {
+    "id": 36,
+    "name": "Clefable",
+    "genus": "Fairy Pokémon",
+    "types": [
+      "Normal"
+    ],
+    "short_lore": "A timid fairy Pokémon that is rarely seen. It will run and hide the moment it senses people.",
+    "evolutions": [
+      {
+        "id": 35,
+        "name": "Clefairy",
+        "stage": 1,
+        "trigger": "Base"
+      },
+      {
+        "id": 36,
+        "name": "Clefable",
+        "stage": 2,
+        "trigger": "Moon Stone"
+      }
+    ],
+    "weaknesses": [
+      "Fighting"
+    ]
+  },
+  {
+    "id": 37,
+    "name": "Vulpix",
+    "genus": "Fox Pokémon",
+    "types": [
+      "Fire"
+    ],
+    "short_lore": "At the time of birth, it has just one tail. The tail splits from its tip as it grows older.",
+    "evolutions": [
+      {
+        "id": 37,
+        "name": "Vulpix",
+        "stage": 1,
+        "trigger": "Base"
+      },
+      {
+        "id": 38,
+        "name": "Ninetales",
+        "stage": 2,
+        "trigger": "Fire Stone"
+      }
+    ],
+    "weaknesses": [
+      "Water",
+      "Ground",
+      "Rock"
+    ]
+  },
+  {
+    "id": 38,
+    "name": "Ninetales",
+    "genus": "Fox Pokémon",
+    "types": [
+      "Fire"
+    ],
+    "short_lore": "Very smart and very vengeful. Grabbing one of its many tails could result in a 1,000-year curse.",
+    "evolutions": [
+      {
+        "id": 37,
+        "name": "Vulpix",
+        "stage": 1,
+        "trigger": "Base"
+      },
+      {
+        "id": 38,
+        "name": "Ninetales",
+        "stage": 2,
+        "trigger": "Fire Stone"
+      }
+    ],
+    "weaknesses": [
+      "Water",
+      "Ground",
+      "Rock"
+    ]
+  },
+  {
+    "id": 39,
+    "name": "Jigglypuff",
+    "genus": "Balloon Pokémon",
+    "types": [
+      "Normal"
+    ],
+    "short_lore": "When its huge eyes light up, it sings a mysteriously soothing melody that lulls its enemies to sleep.",
+    "evolutions": [
+      {
+        "id": 39,
+        "name": "Jigglypuff",
+        "stage": 1,
+        "trigger": "Base"
+      },
+      {
+        "id": 40,
+        "name": "Wigglytuff",
+        "stage": 2,
+        "trigger": "Moon Stone"
+      }
+    ],
+    "weaknesses": [
+      "Fighting"
+    ]
+  },
+  {
+    "id": 40,
+    "name": "Wigglytuff",
+    "genus": "Balloon Pokémon",
+    "types": [
+      "Normal"
+    ],
+    "short_lore": "The body is soft and rubbery. When angered, it will suck in air and inflate itself to an enormous size.",
+    "evolutions": [
+      {
+        "id": 39,
+        "name": "Jigglypuff",
+        "stage": 1,
+        "trigger": "Base"
+      },
+      {
+        "id": 40,
+        "name": "Wigglytuff",
+        "stage": 2,
+        "trigger": "Moon Stone"
+      }
+    ],
+    "weaknesses": [
+      "Fighting"
+    ]
+  },
+  {
+    "id": 41,
+    "name": "Zubat",
+    "genus": "Bat Pokémon",
+    "types": [
+      "Poison",
+      "Flying"
+    ],
+    "short_lore": "Forms colonies in perpetually dark places. Uses ultrasonic waves to identify and approach targets.",
+    "evolutions": [
+      {
+        "id": 41,
+        "name": "Zubat",
+        "stage": 1,
+        "trigger": "Base"
+      },
+      {
+        "id": 42,
+        "name": "Golbat",
+        "stage": 2,
+        "trigger": "Lv. 22"
+      }
+    ],
+    "weaknesses": [
+      "Electric",
+      "Ice",
+      "Psychic",
+      "Rock"
+    ]
+  },
+  {
+    "id": 42,
+    "name": "Golbat",
+    "genus": "Bat Pokémon",
+    "types": [
+      "Poison",
+      "Flying"
+    ],
+    "short_lore": "Once it strikes, it will not stop draining energy from the victim even if it gets too heavy to fly.",
+    "evolutions": [
+      {
+        "id": 41,
+        "name": "Zubat",
+        "stage": 1,
+        "trigger": "Base"
+      },
+      {
+        "id": 42,
+        "name": "Golbat",
+        "stage": 2,
+        "trigger": "Lv. 22"
+      }
+    ],
+    "weaknesses": [
+      "Electric",
+      "Ice",
+      "Psychic",
+      "Rock"
+    ]
+  },
+  {
+    "id": 43,
+    "name": "Oddish",
+    "genus": "Weed Pokémon",
+    "types": [
+      "Grass",
+      "Poison"
+    ],
+    "short_lore": "During the day, it keeps its face buried in the ground. At night, it wanders around sowing its seeds.",
+    "evolutions": [
+      {
+        "id": 43,
+        "name": "Oddish",
+        "stage": 1,
+        "trigger": "Base"
+      },
+      {
+        "id": 44,
+        "name": "Gloom",
+        "stage": 2,
+        "trigger": "Lv. 21"
+      },
+      {
+        "id": 45,
+        "name": "Vileplume",
+        "stage": 3,
+        "trigger": "Leaf Stone"
+      }
+    ],
+    "weaknesses": [
+      "Fire",
+      "Ice",
+      "Flying",
+      "Psychic"
+    ]
+  },
+  {
+    "id": 44,
+    "name": "Gloom",
+    "genus": "Weed Pokémon",
+    "types": [
+      "Grass",
+      "Poison"
+    ],
+    "short_lore": "The fluid that oozes from its mouth isn't drool. It is a nectar that is used to attract prey.",
+    "evolutions": [
+      {
+        "id": 43,
+        "name": "Oddish",
+        "stage": 1,
+        "trigger": "Base"
+      },
+      {
+        "id": 44,
+        "name": "Gloom",
+        "stage": 2,
+        "trigger": "Lv. 21"
+      },
+      {
+        "id": 45,
+        "name": "Vileplume",
+        "stage": 3,
+        "trigger": "Leaf Stone"
+      }
+    ],
+    "weaknesses": [
+      "Fire",
+      "Ice",
+      "Flying",
+      "Psychic"
+    ]
+  },
+  {
+    "id": 45,
+    "name": "Vileplume",
+    "genus": "Flower Pokémon",
+    "types": [
+      "Grass",
+      "Poison"
+    ],
+    "short_lore": "The larger its petals, the more toxic pollen it contains. Its big head is heavy and hard to hold up.",
+    "evolutions": [
+      {
+        "id": 43,
+        "name": "Oddish",
+        "stage": 1,
+        "trigger": "Base"
+      },
+      {
+        "id": 44,
+        "name": "Gloom",
+        "stage": 2,
+        "trigger": "Lv. 21"
+      },
+      {
+        "id": 45,
+        "name": "Vileplume",
+        "stage": 3,
+        "trigger": "Leaf Stone"
+      }
+    ],
+    "weaknesses": [
+      "Fire",
+      "Ice",
+      "Flying",
+      "Psychic"
+    ]
+  },
+  {
+    "id": 46,
+    "name": "Paras",
+    "genus": "Mushroom Pokémon",
+    "types": [
+      "Bug",
+      "Grass"
+    ],
+    "short_lore": "Burrows to suck tree roots. The mushrooms on its back grow by drawing nutrients from the bug host.",
+    "evolutions": [
+      {
+        "id": 46,
+        "name": "Paras",
+        "stage": 1,
+        "trigger": "Base"
+      },
+      {
+        "id": 47,
+        "name": "Parasect",
+        "stage": 2,
+        "trigger": "Lv. 24"
+      }
+    ],
+    "weaknesses": [
+      "Fire",
+      "Ice",
+      "Poison",
+      "Flying",
+      "Bug",
+      "Rock"
+    ]
+  },
+  {
+    "id": 47,
+    "name": "Parasect",
+    "genus": "Mushroom Pokémon",
+    "types": [
+      "Bug",
+      "Grass"
+    ],
+    "short_lore": "A host-parasite pair in which the parasite mushroom has taken over the host bug. Prefers damp places.",
+    "evolutions": [
+      {
+        "id": 46,
+        "name": "Paras",
+        "stage": 1,
+        "trigger": "Base"
+      },
+      {
+        "id": 47,
+        "name": "Parasect",
+        "stage": 2,
+        "trigger": "Lv. 24"
+      }
+    ],
+    "weaknesses": [
+      "Fire",
+      "Ice",
+      "Poison",
+      "Flying",
+      "Bug",
+      "Rock"
+    ]
+  },
+  {
+    "id": 48,
+    "name": "Venonat",
+    "genus": "Insect Pokémon",
+    "types": [
+      "Bug",
+      "Poison"
+    ],
+    "short_lore": "Lives in the shadows of tall trees where it eats insects. It is attracted by light at night.",
+    "evolutions": [
+      {
+        "id": 48,
+        "name": "Venonat",
+        "stage": 1,
+        "trigger": "Base"
+      },
+      {
+        "id": 49,
+        "name": "Venomoth",
+        "stage": 2,
+        "trigger": "Lv. 31"
+      }
+    ],
+    "weaknesses": [
+      "Fire",
+      "Flying",
+      "Psychic",
+      "Rock"
+    ]
+  },
+  {
+    "id": 49,
+    "name": "Venomoth",
+    "genus": "Poison Moth Pokémon",
+    "types": [
+      "Bug",
+      "Poison"
+    ],
+    "short_lore": "The dust-like scales covering its wings are color coded to indicate the kinds of poison it has.",
+    "evolutions": [
+      {
+        "id": 48,
+        "name": "Venonat",
+        "stage": 1,
+        "trigger": "Base"
+      },
+      {
+        "id": 49,
+        "name": "Venomoth",
+        "stage": 2,
+        "trigger": "Lv. 31"
+      }
+    ],
+    "weaknesses": [
+      "Fire",
+      "Flying",
+      "Psychic",
+      "Rock"
+    ]
+  },
+  {
+    "id": 50,
+    "name": "Diglett",
+    "genus": "Mole Pokémon",
+    "types": [
+      "Ground"
+    ],
+    "short_lore": "Lives about one yard underground where it feeds on plant roots. It sometimes appears above ground.",
+    "evolutions": [
+      {
+        "id": 50,
+        "name": "Diglett",
+        "stage": 1,
+        "trigger": "Base"
+      },
+      {
+        "id": 51,
+        "name": "Dugtrio",
+        "stage": 2,
+        "trigger": "Lv. 26"
+      }
+    ],
+    "weaknesses": [
+      "Water",
+      "Grass",
+      "Ice"
+    ]
+  },
+  {
+    "id": 51,
+    "name": "Dugtrio",
+    "genus": "Mole Pokémon",
+    "types": [
+      "Ground"
+    ],
+    "short_lore": "A team of Diglett triplets. It triggers huge earthquakes by burrowing 60 miles underground.",
+    "evolutions": [
+      {
+        "id": 50,
+        "name": "Diglett",
+        "stage": 1,
+        "trigger": "Base"
+      },
+      {
+        "id": 51,
+        "name": "Dugtrio",
+        "stage": 2,
+        "trigger": "Lv. 26"
+      }
+    ],
+    "weaknesses": [
+      "Water",
+      "Grass",
+      "Ice"
+    ]
+  },
+  {
+    "id": 52,
+    "name": "Meowth",
+    "genus": "Scratch Cat Pokémon",
+    "types": [
+      "Normal"
+    ],
+    "short_lore": "Adores circular objects. Wanders the streets on a nightly basis to look for dropped loose change.",
+    "evolutions": [
+      {
+        "id": 52,
+        "name": "Meowth",
+        "stage": 1,
+        "trigger": "Base"
+      },
+      {
+        "id": 53,
+        "name": "Persian",
+        "stage": 2,
+        "trigger": "Lv. 28"
+      }
+    ],
+    "weaknesses": [
+      "Fighting"
+    ]
+  },
+  {
+    "id": 53,
+    "name": "Persian",
+    "genus": "Classy Cat Pokémon",
+    "types": [
+      "Normal"
+    ],
+    "short_lore": "Although its fur has many admirers, it is tough to raise as a pet because of its fickle meanness.",
+    "evolutions": [
+      {
+        "id": 52,
+        "name": "Meowth",
+        "stage": 1,
+        "trigger": "Base"
+      },
+      {
+        "id": 53,
+        "name": "Persian",
+        "stage": 2,
+        "trigger": "Lv. 28"
+      }
+    ],
+    "weaknesses": [
+      "Fighting"
+    ]
+  },
+  {
+    "id": 54,
+    "name": "Psyduck",
+    "genus": "Duck Pokémon",
+    "types": [
+      "Water"
+    ],
+    "short_lore": "While lulling its enemies with its vacant look, this wily Pokémon will use psychokinetic powers.",
+    "evolutions": [
+      {
+        "id": 54,
+        "name": "Psyduck",
+        "stage": 1,
+        "trigger": "Base"
+      },
+      {
+        "id": 55,
+        "name": "Golduck",
+        "stage": 2,
+        "trigger": "Lv. 33"
+      }
+    ],
+    "weaknesses": [
+      "Electric",
+      "Grass"
+    ]
+  },
+  {
+    "id": 55,
+    "name": "Golduck",
+    "genus": "Duck Pokémon",
+    "types": [
+      "Water"
+    ],
+    "short_lore": "Often seen swimming elegantly by lake shores. It is often mistaken for the Japanese monster, Kappa.",
+    "evolutions": [
+      {
+        "id": 54,
+        "name": "Psyduck",
+        "stage": 1,
+        "trigger": "Base"
+      },
+      {
+        "id": 55,
+        "name": "Golduck",
+        "stage": 2,
+        "trigger": "Lv. 33"
+      }
+    ],
+    "weaknesses": [
+      "Electric",
+      "Grass"
+    ]
+  },
+  {
+    "id": 56,
+    "name": "Mankey",
+    "genus": "Pig Monkey Pokémon",
+    "types": [
+      "Fighting"
+    ],
+    "short_lore": "Extremely quick to anger. It could be docile one moment then thrashing away the next instant.",
+    "evolutions": [
+      {
+        "id": 56,
+        "name": "Mankey",
+        "stage": 1,
+        "trigger": "Base"
+      },
+      {
+        "id": 57,
+        "name": "Primeape",
+        "stage": 2,
+        "trigger": "Lv. 28"
+      }
+    ],
+    "weaknesses": [
+      "Flying",
+      "Psychic"
+    ]
+  },
+  {
+    "id": 57,
+    "name": "Primeape",
+    "genus": "Pig Monkey Pokémon",
+    "types": [
+      "Fighting"
+    ],
+    "short_lore": "Always furious and tenacious to boot. It will not abandon chasing its quarry until it is caught.",
+    "evolutions": [
+      {
+        "id": 56,
+        "name": "Mankey",
+        "stage": 1,
+        "trigger": "Base"
+      },
+      {
+        "id": 57,
+        "name": "Primeape",
+        "stage": 2,
+        "trigger": "Lv. 28"
+      }
+    ],
+    "weaknesses": [
+      "Flying",
+      "Psychic"
+    ]
+  },
+  {
+    "id": 58,
+    "name": "Growlithe",
+    "genus": "Puppy Pokémon",
+    "types": [
+      "Fire"
+    ],
+    "short_lore": "Very protective of its territory. It will bark and bite to repel intruders from its space.",
+    "evolutions": [
+      {
+        "id": 58,
+        "name": "Growlithe",
+        "stage": 1,
+        "trigger": "Base"
+      },
+      {
+        "id": 59,
+        "name": "Arcanine",
+        "stage": 2,
+        "trigger": "Fire Stone"
+      }
+    ],
+    "weaknesses": [
+      "Water",
+      "Ground",
+      "Rock"
+    ]
+  },
+  {
+    "id": 59,
+    "name": "Arcanine",
+    "genus": "Legendary Pokémon",
+    "types": [
+      "Fire"
+    ],
+    "short_lore": "A Pokémon that has been admired since the past for its beauty. It runs agilely as if on wings.",
+    "evolutions": [
+      {
+        "id": 58,
+        "name": "Growlithe",
+        "stage": 1,
+        "trigger": "Base"
+      },
+      {
+        "id": 59,
+        "name": "Arcanine",
+        "stage": 2,
+        "trigger": "Fire Stone"
+      }
+    ],
+    "weaknesses": [
+      "Water",
+      "Ground",
+      "Rock"
+    ]
+  },
+  {
+    "id": 60,
+    "name": "Poliwag",
+    "genus": "Tadpole Pokémon",
+    "types": [
+      "Water"
+    ],
+    "short_lore": "Its newly grown legs prevent it from running. It appears to prefer swimming than trying to stand.",
+    "evolutions": [
+      {
+        "id": 60,
+        "name": "Poliwag",
+        "stage": 1,
+        "trigger": "Base"
+      },
+      {
+        "id": 61,
+        "name": "Poliwhirl",
+        "stage": 2,
+        "trigger": "Lv. 25"
+      },
+      {
+        "id": 62,
+        "name": "Poliwrath",
+        "stage": 3,
+        "trigger": "Water Stone"
+      }
+    ],
+    "weaknesses": [
+      "Electric",
+      "Grass"
+    ]
+  },
+  {
+    "id": 61,
+    "name": "Poliwhirl",
+    "genus": "Tadpole Pokémon",
+    "types": [
+      "Water"
+    ],
+    "short_lore": "Capable of living in or out of water. When out of water, it sweats to keep its body slimy.",
+    "evolutions": [
+      {
+        "id": 60,
+        "name": "Poliwag",
+        "stage": 1,
+        "trigger": "Base"
+      },
+      {
+        "id": 61,
+        "name": "Poliwhirl",
+        "stage": 2,
+        "trigger": "Lv. 25"
+      },
+      {
+        "id": 62,
+        "name": "Poliwrath",
+        "stage": 3,
+        "trigger": "Water Stone"
+      }
+    ],
+    "weaknesses": [
+      "Electric",
+      "Grass"
+    ]
+  },
+  {
+    "id": 62,
+    "name": "Poliwrath",
+    "genus": "Tadpole Pokémon",
+    "types": [
+      "Water",
+      "Fighting"
+    ],
+    "short_lore": "An adept swimmer at both the front crawl and breast stroke. Easily overtakes the best human swimmers.",
+    "evolutions": [
+      {
+        "id": 60,
+        "name": "Poliwag",
+        "stage": 1,
+        "trigger": "Base"
+      },
+      {
+        "id": 61,
+        "name": "Poliwhirl",
+        "stage": 2,
+        "trigger": "Lv. 25"
+      },
+      {
+        "id": 62,
+        "name": "Poliwrath",
+        "stage": 3,
+        "trigger": "Water Stone"
+      }
+    ],
+    "weaknesses": [
+      "Electric",
+      "Grass",
+      "Flying",
+      "Psychic"
+    ]
+  },
+  {
+    "id": 63,
+    "name": "Abra",
+    "genus": "Psi Pokémon",
+    "types": [
+      "Psychic"
+    ],
+    "short_lore": "Using its ability to read minds, it will identify impending danger and teleport to safety.",
+    "evolutions": [
+      {
+        "id": 63,
+        "name": "Abra",
+        "stage": 1,
+        "trigger": "Base"
+      },
+      {
+        "id": 64,
+        "name": "Kadabra",
+        "stage": 2,
+        "trigger": "Lv. 16"
+      },
+      {
+        "id": 65,
+        "name": "Alakazam",
+        "stage": 3,
+        "trigger": "Trade"
+      }
+    ],
+    "weaknesses": [
+      "Bug",
+      "Ghost"
+    ]
+  },
+  {
+    "id": 64,
+    "name": "Kadabra",
+    "genus": "Psi Pokémon",
+    "types": [
+      "Psychic"
+    ],
+    "short_lore": "It emits special alpha waves from its body that induce headaches just by being close by.",
+    "evolutions": [
+      {
+        "id": 63,
+        "name": "Abra",
+        "stage": 1,
+        "trigger": "Base"
+      },
+      {
+        "id": 64,
+        "name": "Kadabra",
+        "stage": 2,
+        "trigger": "Lv. 16"
+      },
+      {
+        "id": 65,
+        "name": "Alakazam",
+        "stage": 3,
+        "trigger": "Trade"
+      }
+    ],
+    "weaknesses": [
+      "Bug",
+      "Ghost"
+    ]
+  },
+  {
+    "id": 65,
+    "name": "Alakazam",
+    "genus": "Psi Pokémon",
+    "types": [
+      "Psychic"
+    ],
+    "short_lore": "Its brain can outperform a supercomputer. Its intelligence quotient is said to be 5,000.",
+    "evolutions": [
+      {
+        "id": 63,
+        "name": "Abra",
+        "stage": 1,
+        "trigger": "Base"
+      },
+      {
+        "id": 64,
+        "name": "Kadabra",
+        "stage": 2,
+        "trigger": "Lv. 16"
+      },
+      {
+        "id": 65,
+        "name": "Alakazam",
+        "stage": 3,
+        "trigger": "Trade"
+      }
+    ],
+    "weaknesses": [
+      "Bug",
+      "Ghost"
+    ]
+  },
+  {
+    "id": 66,
+    "name": "Machop",
+    "genus": "Superpower Pokémon",
+    "types": [
+      "Fighting"
+    ],
+    "short_lore": "Loves to build its muscles. It trains in all styles of martial arts to become even stronger.",
+    "evolutions": [
+      {
+        "id": 66,
+        "name": "Machop",
+        "stage": 1,
+        "trigger": "Base"
+      },
+      {
+        "id": 67,
+        "name": "Machoke",
+        "stage": 2,
+        "trigger": "Lv. 28"
+      },
+      {
+        "id": 68,
+        "name": "Machamp",
+        "stage": 3,
+        "trigger": "Trade"
+      }
+    ],
+    "weaknesses": [
+      "Flying",
+      "Psychic"
+    ]
+  },
+  {
+    "id": 67,
+    "name": "Machoke",
+    "genus": "Superpower Pokémon",
+    "types": [
+      "Fighting"
+    ],
+    "short_lore": "Its muscular body is so powerful, it must wear a power save belt to be able to regulate its motions.",
+    "evolutions": [
+      {
+        "id": 66,
+        "name": "Machop",
+        "stage": 1,
+        "trigger": "Base"
+      },
+      {
+        "id": 67,
+        "name": "Machoke",
+        "stage": 2,
+        "trigger": "Lv. 28"
+      },
+      {
+        "id": 68,
+        "name": "Machamp",
+        "stage": 3,
+        "trigger": "Trade"
+      }
+    ],
+    "weaknesses": [
+      "Flying",
+      "Psychic"
+    ]
+  },
+  {
+    "id": 68,
+    "name": "Machamp",
+    "genus": "Superpower Pokémon",
+    "types": [
+      "Fighting"
+    ],
+    "short_lore": "Using its heavy muscles, it throws powerful punches that can send the victim clear over the horizon.",
+    "evolutions": [
+      {
+        "id": 66,
+        "name": "Machop",
+        "stage": 1,
+        "trigger": "Base"
+      },
+      {
+        "id": 67,
+        "name": "Machoke",
+        "stage": 2,
+        "trigger": "Lv. 28"
+      },
+      {
+        "id": 68,
+        "name": "Machamp",
+        "stage": 3,
+        "trigger": "Trade"
+      }
+    ],
+    "weaknesses": [
+      "Flying",
+      "Psychic"
+    ]
+  },
+  {
+    "id": 69,
+    "name": "Bellsprout",
+    "genus": "Flower Pokémon",
+    "types": [
+      "Grass",
+      "Poison"
+    ],
+    "short_lore": "A carnivorous Pokémon that traps and eats bugs. It uses its root feet to soak up needed moisture.",
+    "evolutions": [
+      {
+        "id": 69,
+        "name": "Bellsprout",
+        "stage": 1,
+        "trigger": "Base"
+      },
+      {
+        "id": 70,
+        "name": "Weepinbell",
+        "stage": 2,
+        "trigger": "Lv. 21"
+      },
+      {
+        "id": 71,
+        "name": "Victreebel",
+        "stage": 3,
+        "trigger": "Leaf Stone"
+      }
+    ],
+    "weaknesses": [
+      "Fire",
+      "Ice",
+      "Flying",
+      "Psychic"
+    ]
+  },
+  {
+    "id": 70,
+    "name": "Weepinbell",
+    "genus": "Flycatcher Pokémon",
+    "types": [
+      "Grass",
+      "Poison"
+    ],
+    "short_lore": "It spits out PoisonPowder to immobilize the enemy and then finishes it with a spray of Acid.",
+    "evolutions": [
+      {
+        "id": 69,
+        "name": "Bellsprout",
+        "stage": 1,
+        "trigger": "Base"
+      },
+      {
+        "id": 70,
+        "name": "Weepinbell",
+        "stage": 2,
+        "trigger": "Lv. 21"
+      },
+      {
+        "id": 71,
+        "name": "Victreebel",
+        "stage": 3,
+        "trigger": "Leaf Stone"
+      }
+    ],
+    "weaknesses": [
+      "Fire",
+      "Ice",
+      "Flying",
+      "Psychic"
+    ]
+  },
+  {
+    "id": 71,
+    "name": "Victreebel",
+    "genus": "Flycatcher Pokémon",
+    "types": [
+      "Grass",
+      "Poison"
+    ],
+    "short_lore": "Said to live in huge colonies deep in jungles, although no one has ever returned from there.",
+    "evolutions": [
+      {
+        "id": 69,
+        "name": "Bellsprout",
+        "stage": 1,
+        "trigger": "Base"
+      },
+      {
+        "id": 70,
+        "name": "Weepinbell",
+        "stage": 2,
+        "trigger": "Lv. 21"
+      },
+      {
+        "id": 71,
+        "name": "Victreebel",
+        "stage": 3,
+        "trigger": "Leaf Stone"
+      }
+    ],
+    "weaknesses": [
+      "Fire",
+      "Ice",
+      "Flying",
+      "Psychic"
+    ]
+  },
+  {
+    "id": 72,
+    "name": "Tentacool",
+    "genus": "Jellyfish Pokémon",
+    "types": [
+      "Water",
+      "Poison"
+    ],
+    "short_lore": "Drifts in shallow seas. Anglers who hook them by accident are often punished by its stinging acid.",
+    "evolutions": [
+      {
+        "id": 72,
+        "name": "Tentacool",
+        "stage": 1,
+        "trigger": "Base"
+      },
+      {
+        "id": 73,
+        "name": "Tentacruel",
+        "stage": 2,
+        "trigger": "Lv. 30"
+      }
+    ],
+    "weaknesses": [
+      "Electric",
+      "Ground",
+      "Psychic"
+    ]
+  },
+  {
+    "id": 73,
+    "name": "Tentacruel",
+    "genus": "Jellyfish Pokémon",
+    "types": [
+      "Water",
+      "Poison"
+    ],
+    "short_lore": "The tentacles are normally kept short. On hunts, they are extended to ensnare and immobilize prey.",
+    "evolutions": [
+      {
+        "id": 72,
+        "name": "Tentacool",
+        "stage": 1,
+        "trigger": "Base"
+      },
+      {
+        "id": 73,
+        "name": "Tentacruel",
+        "stage": 2,
+        "trigger": "Lv. 30"
+      }
+    ],
+    "weaknesses": [
+      "Electric",
+      "Ground",
+      "Psychic"
+    ]
+  },
+  {
+    "id": 74,
+    "name": "Geodude",
+    "genus": "Rock Pokémon",
+    "types": [
+      "Rock",
+      "Ground"
+    ],
+    "short_lore": "Found in fields and mountains. Mistaking them for boulders, people often step or trip on them.",
+    "evolutions": [
+      {
+        "id": 74,
+        "name": "Geodude",
+        "stage": 1,
+        "trigger": "Base"
+      },
+      {
+        "id": 75,
+        "name": "Graveler",
+        "stage": 2,
+        "trigger": "Lv. 25"
+      },
+      {
+        "id": 76,
+        "name": "Golem",
+        "stage": 3,
+        "trigger": "Trade"
+      }
+    ],
+    "weaknesses": [
+      "Water",
+      "Grass",
+      "Ice",
+      "Fighting",
+      "Ground"
+    ]
+  },
+  {
+    "id": 75,
+    "name": "Graveler",
+    "genus": "Rock Pokémon",
+    "types": [
+      "Rock",
+      "Ground"
+    ],
+    "short_lore": "Rolls down slopes to move. It rolls over any obstacle without slowing or changing its direction.",
+    "evolutions": [
+      {
+        "id": 74,
+        "name": "Geodude",
+        "stage": 1,
+        "trigger": "Base"
+      },
+      {
+        "id": 75,
+        "name": "Graveler",
+        "stage": 2,
+        "trigger": "Lv. 25"
+      },
+      {
+        "id": 76,
+        "name": "Golem",
+        "stage": 3,
+        "trigger": "Trade"
+      }
+    ],
+    "weaknesses": [
+      "Water",
+      "Grass",
+      "Ice",
+      "Fighting",
+      "Ground"
+    ]
+  },
+  {
+    "id": 76,
+    "name": "Golem",
+    "genus": "Megaton Pokémon",
+    "types": [
+      "Rock",
+      "Ground"
+    ],
+    "short_lore": "Its boulder-like body is extremely hard. It can easily withstand dynamite blasts without damage.",
+    "evolutions": [
+      {
+        "id": 74,
+        "name": "Geodude",
+        "stage": 1,
+        "trigger": "Base"
+      },
+      {
+        "id": 75,
+        "name": "Graveler",
+        "stage": 2,
+        "trigger": "Lv. 25"
+      },
+      {
+        "id": 76,
+        "name": "Golem",
+        "stage": 3,
+        "trigger": "Trade"
+      }
+    ],
+    "weaknesses": [
+      "Water",
+      "Grass",
+      "Ice",
+      "Fighting",
+      "Ground"
+    ]
+  },
+  {
+    "id": 77,
+    "name": "Ponyta",
+    "genus": "Fire Horse Pokémon",
+    "types": [
+      "Fire"
+    ],
+    "short_lore": "Its hooves are 10 times harder than diamonds. It can trample anything completely flat in little time.",
+    "evolutions": [
+      {
+        "id": 77,
+        "name": "Ponyta",
+        "stage": 1,
+        "trigger": "Base"
+      },
+      {
+        "id": 78,
+        "name": "Rapidash",
+        "stage": 2,
+        "trigger": "Lv. 40"
+      }
+    ],
+    "weaknesses": [
+      "Water",
+      "Ground",
+      "Rock"
+    ]
+  },
+  {
+    "id": 78,
+    "name": "Rapidash",
+    "genus": "Fire Horse Pokémon",
+    "types": [
+      "Fire"
+    ],
+    "short_lore": "Very competitive, this Pokémon will chase anything that moves fast in the hopes of racing it.",
+    "evolutions": [
+      {
+        "id": 77,
+        "name": "Ponyta",
+        "stage": 1,
+        "trigger": "Base"
+      },
+      {
+        "id": 78,
+        "name": "Rapidash",
+        "stage": 2,
+        "trigger": "Lv. 40"
+      }
+    ],
+    "weaknesses": [
+      "Water",
+      "Ground",
+      "Rock"
+    ]
+  },
+  {
+    "id": 79,
+    "name": "Slowpoke",
+    "genus": "Dopey Pokémon",
+    "types": [
+      "Water",
+      "Psychic"
+    ],
+    "short_lore": "Incredibly slow and dopey. It takes 5 seconds for it to feel pain when under attack.",
+    "evolutions": [
+      {
+        "id": 79,
+        "name": "Slowpoke",
+        "stage": 1,
+        "trigger": "Base"
+      },
+      {
+        "id": 80,
+        "name": "Slowbro",
+        "stage": 2,
+        "trigger": "Lv. 37"
+      }
+    ],
+    "weaknesses": [
+      "Electric",
+      "Grass",
+      "Bug",
+      "Ghost"
+    ]
+  },
+  {
+    "id": 80,
+    "name": "Slowbro",
+    "genus": "Hermit Crab Pokémon",
+    "types": [
+      "Water",
+      "Psychic"
+    ],
+    "short_lore": "The Shellder that is latched onto Slowpoke's tail is said to feed on the host's left over scraps.",
+    "evolutions": [
+      {
+        "id": 79,
+        "name": "Slowpoke",
+        "stage": 1,
+        "trigger": "Base"
+      },
+      {
+        "id": 80,
+        "name": "Slowbro",
+        "stage": 2,
+        "trigger": "Lv. 37"
+      }
+    ],
+    "weaknesses": [
+      "Electric",
+      "Grass",
+      "Bug",
+      "Ghost"
+    ]
+  },
+  {
+    "id": 81,
+    "name": "Magnemite",
+    "genus": "Magnet Pokémon",
+    "types": [
+      "Electric"
+    ],
+    "short_lore": "Uses anti-gravity to stay suspended. Appears without warning and uses Thunder Wave and similar moves.",
+    "evolutions": [
+      {
+        "id": 81,
+        "name": "Magnemite",
+        "stage": 1,
+        "trigger": "Base"
+      },
+      {
+        "id": 82,
+        "name": "Magneton",
+        "stage": 2,
+        "trigger": "Lv. 30"
+      }
+    ],
+    "weaknesses": [
+      "Ground"
+    ]
+  },
+  {
+    "id": 82,
+    "name": "Magneton",
+    "genus": "Magnet Pokémon",
+    "types": [
+      "Electric"
+    ],
+    "short_lore": "Formed by several Magnemite linked together. They frequently appear when sunspots flare up.",
+    "evolutions": [
+      {
+        "id": 81,
+        "name": "Magnemite",
+        "stage": 1,
+        "trigger": "Base"
+      },
+      {
+        "id": 82,
+        "name": "Magneton",
+        "stage": 2,
+        "trigger": "Lv. 30"
+      }
+    ],
+    "weaknesses": [
+      "Ground"
+    ]
+  },
+  {
+    "id": 83,
+    "name": "Farfetch'd",
+    "genus": "Wild Duck Pokémon",
+    "types": [
+      "Normal",
+      "Flying"
+    ],
+    "short_lore": "The sprig of green onions it holds is its weapon. It is used much like a metal sword.",
+    "evolutions": [
+      {
+        "id": 83,
+        "name": "Farfetch'd",
+        "stage": 1,
+        "trigger": "Base"
+      }
+    ],
+    "weaknesses": [
+      "Electric",
+      "Ice",
+      "Rock"
+    ]
+  },
+  {
+    "id": 84,
+    "name": "Doduo",
+    "genus": "Twin Bird Pokémon",
+    "types": [
+      "Normal",
+      "Flying"
+    ],
+    "short_lore": "A bird that makes up for its poor flying with its fast foot speed. Leaves giant footprints.",
+    "evolutions": [
+      {
+        "id": 84,
+        "name": "Doduo",
+        "stage": 1,
+        "trigger": "Base"
+      },
+      {
+        "id": 85,
+        "name": "Dodrio",
+        "stage": 2,
+        "trigger": "Lv. 31"
+      }
+    ],
+    "weaknesses": [
+      "Electric",
+      "Ice",
+      "Rock"
+    ]
+  },
+  {
+    "id": 85,
+    "name": "Dodrio",
+    "genus": "Triple Bird Pokémon",
+    "types": [
+      "Normal",
+      "Flying"
+    ],
+    "short_lore": "Uses its three brains to execute complex plans. While two heads sleep, one head stays awake.",
+    "evolutions": [
+      {
+        "id": 84,
+        "name": "Doduo",
+        "stage": 1,
+        "trigger": "Base"
+      },
+      {
+        "id": 85,
+        "name": "Dodrio",
+        "stage": 2,
+        "trigger": "Lv. 31"
+      }
+    ],
+    "weaknesses": [
+      "Electric",
+      "Ice",
+      "Rock"
+    ]
+  },
+  {
+    "id": 86,
+    "name": "Seel",
+    "genus": "Sea Lion Pokémon",
+    "types": [
+      "Water"
+    ],
+    "short_lore": "The protruding horn on its head is very hard. It is used for bashing through thick ice.",
+    "evolutions": [
+      {
+        "id": 86,
+        "name": "Seel",
+        "stage": 1,
+        "trigger": "Base"
+      },
+      {
+        "id": 87,
+        "name": "Dewgong",
+        "stage": 2,
+        "trigger": "Lv. 34"
+      }
+    ],
+    "weaknesses": [
+      "Electric",
+      "Grass"
+    ]
+  },
+  {
+    "id": 87,
+    "name": "Dewgong",
+    "genus": "Sea Lion Pokémon",
+    "types": [
+      "Water",
+      "Ice"
+    ],
+    "short_lore": "Stores thermal energy in its body. Swims at a steady 8 knots even in intensely cold waters.",
+    "evolutions": [
+      {
+        "id": 86,
+        "name": "Seel",
+        "stage": 1,
+        "trigger": "Base"
+      },
+      {
+        "id": 87,
+        "name": "Dewgong",
+        "stage": 2,
+        "trigger": "Lv. 34"
+      }
+    ],
+    "weaknesses": [
+      "Electric",
+      "Grass",
+      "Fighting",
+      "Rock"
+    ]
+  },
+  {
+    "id": 88,
+    "name": "Grimer",
+    "genus": "Sludge Pokémon",
+    "types": [
+      "Poison"
+    ],
+    "short_lore": "Appears in filthy areas. Thrives by sucking up polluted sludge that is pumped out of factories.",
+    "evolutions": [
+      {
+        "id": 88,
+        "name": "Grimer",
+        "stage": 1,
+        "trigger": "Base"
+      },
+      {
+        "id": 89,
+        "name": "Muk",
+        "stage": 2,
+        "trigger": "Lv. 38"
+      }
+    ],
+    "weaknesses": [
+      "Ground",
+      "Psychic"
+    ]
+  },
+  {
+    "id": 89,
+    "name": "Muk",
+    "genus": "Sludge Pokémon",
+    "types": [
+      "Poison"
+    ],
+    "short_lore": "Thickly covered with a filthy, vile sludge. It is so toxic, even its footprints contain poison.",
+    "evolutions": [
+      {
+        "id": 88,
+        "name": "Grimer",
+        "stage": 1,
+        "trigger": "Base"
+      },
+      {
+        "id": 89,
+        "name": "Muk",
+        "stage": 2,
+        "trigger": "Lv. 38"
+      }
+    ],
+    "weaknesses": [
+      "Ground",
+      "Psychic"
+    ]
+  },
+  {
+    "id": 90,
+    "name": "Shellder",
+    "genus": "Bivalve Pokémon",
+    "types": [
+      "Water"
+    ],
+    "short_lore": "Its hard shell repels any kind of attack. It is vulnerable only when its shell is open.",
+    "evolutions": [
+      {
+        "id": 90,
+        "name": "Shellder",
+        "stage": 1,
+        "trigger": "Base"
+      },
+      {
+        "id": 91,
+        "name": "Cloyster",
+        "stage": 2,
+        "trigger": "Water Stone"
+      }
+    ],
+    "weaknesses": [
+      "Electric",
+      "Grass"
+    ]
+  },
+  {
+    "id": 91,
+    "name": "Cloyster",
+    "genus": "Bivalve Pokémon",
+    "types": [
+      "Water",
+      "Ice"
+    ],
+    "short_lore": "When attacked, it launches its horns in quick volleys. Its innards have never been seen.",
+    "evolutions": [
+      {
+        "id": 90,
+        "name": "Shellder",
+        "stage": 1,
+        "trigger": "Base"
+      },
+      {
+        "id": 91,
+        "name": "Cloyster",
+        "stage": 2,
+        "trigger": "Water Stone"
+      }
+    ],
+    "weaknesses": [
+      "Electric",
+      "Grass",
+      "Fighting",
+      "Rock"
+    ]
+  },
+  {
+    "id": 92,
+    "name": "Gastly",
+    "genus": "Gas Pokémon",
+    "types": [
+      "Ghost",
+      "Poison"
+    ],
+    "short_lore": "Almost invisible, this gaseous Pokémon cloaks the target and puts it to sleep without notice.",
+    "evolutions": [
+      {
+        "id": 92,
+        "name": "Gastly",
+        "stage": 1,
+        "trigger": "Base"
+      },
+      {
+        "id": 93,
+        "name": "Haunter",
+        "stage": 2,
+        "trigger": "Lv. 25"
+      },
+      {
+        "id": 94,
+        "name": "Gengar",
+        "stage": 3,
+        "trigger": "Trade"
+      }
+    ],
+    "weaknesses": [
+      "Ground",
+      "Psychic",
+      "Ghost"
+    ]
+  },
+  {
+    "id": 93,
+    "name": "Haunter",
+    "genus": "Gas Pokémon",
+    "types": [
+      "Ghost",
+      "Poison"
+    ],
+    "short_lore": "Because of its ability to slip through block walls, it is said to be from another dimension.",
+    "evolutions": [
+      {
+        "id": 92,
+        "name": "Gastly",
+        "stage": 1,
+        "trigger": "Base"
+      },
+      {
+        "id": 93,
+        "name": "Haunter",
+        "stage": 2,
+        "trigger": "Lv. 25"
+      },
+      {
+        "id": 94,
+        "name": "Gengar",
+        "stage": 3,
+        "trigger": "Trade"
+      }
+    ],
+    "weaknesses": [
+      "Ground",
+      "Psychic",
+      "Ghost"
+    ]
+  },
+  {
+    "id": 94,
+    "name": "Gengar",
+    "genus": "Shadow Pokémon",
+    "types": [
+      "Ghost",
+      "Poison"
+    ],
+    "short_lore": "Under a full moon, this Pokémon likes to mimic the shadows of people and laugh at their fright.",
+    "evolutions": [
+      {
+        "id": 92,
+        "name": "Gastly",
+        "stage": 1,
+        "trigger": "Base"
+      },
+      {
+        "id": 93,
+        "name": "Haunter",
+        "stage": 2,
+        "trigger": "Lv. 25"
+      },
+      {
+        "id": 94,
+        "name": "Gengar",
+        "stage": 3,
+        "trigger": "Trade"
+      }
+    ],
+    "weaknesses": [
+      "Ground",
+      "Psychic",
+      "Ghost"
+    ]
+  },
+  {
+    "id": 95,
+    "name": "Onix",
+    "genus": "Rock Snake Pokémon",
+    "types": [
+      "Rock",
+      "Ground"
+    ],
+    "short_lore": "As it grows, the stone portions of its body harden to become similar to a diamond, but colored black.",
+    "evolutions": [
+      {
+        "id": 95,
+        "name": "Onix",
+        "stage": 1,
+        "trigger": "Base"
+      }
+    ],
+    "weaknesses": [
+      "Water",
+      "Grass",
+      "Ice",
+      "Fighting",
+      "Ground"
+    ]
+  },
+  {
+    "id": 96,
+    "name": "Drowzee",
+    "genus": "Hypnosis Pokémon",
+    "types": [
+      "Psychic"
+    ],
+    "short_lore": "Puts enemies to sleep then eats their dreams. Occasionally gets sick from eating bad dreams.",
+    "evolutions": [
+      {
+        "id": 96,
+        "name": "Drowzee",
+        "stage": 1,
+        "trigger": "Base"
+      },
+      {
+        "id": 97,
+        "name": "Hypno",
+        "stage": 2,
+        "trigger": "Lv. 26"
+      }
+    ],
+    "weaknesses": [
+      "Bug",
+      "Ghost"
+    ]
+  },
+  {
+    "id": 97,
+    "name": "Hypno",
+    "genus": "Hypnosis Pokémon",
+    "types": [
+      "Psychic"
+    ],
+    "short_lore": "When it locks eyes with an enemy, it will use a mix of PSI moves such as Hypnosis and Confusion.",
+    "evolutions": [
+      {
+        "id": 96,
+        "name": "Drowzee",
+        "stage": 1,
+        "trigger": "Base"
+      },
+      {
+        "id": 97,
+        "name": "Hypno",
+        "stage": 2,
+        "trigger": "Lv. 26"
+      }
+    ],
+    "weaknesses": [
+      "Bug",
+      "Ghost"
+    ]
+  },
+  {
+    "id": 98,
+    "name": "Krabby",
+    "genus": "River Crab Pokémon",
+    "types": [
+      "Water"
+    ],
+    "short_lore": "Its pincers are not only powerful weapons, they are used for balance when walking sideways.",
+    "evolutions": [
+      {
+        "id": 98,
+        "name": "Krabby",
+        "stage": 1,
+        "trigger": "Base"
+      },
+      {
+        "id": 99,
+        "name": "Kingler",
+        "stage": 2,
+        "trigger": "Lv. 28"
+      }
+    ],
+    "weaknesses": [
+      "Electric",
+      "Grass"
+    ]
+  },
+  {
+    "id": 99,
+    "name": "Kingler",
+    "genus": "Pincer Pokémon",
+    "types": [
+      "Water"
+    ],
+    "short_lore": "The large pincer has 10,000 hp of crushing power. However, its huge size makes it unwieldy to use.",
+    "evolutions": [
+      {
+        "id": 98,
+        "name": "Krabby",
+        "stage": 1,
+        "trigger": "Base"
+      },
+      {
+        "id": 99,
+        "name": "Kingler",
+        "stage": 2,
+        "trigger": "Lv. 28"
+      }
+    ],
+    "weaknesses": [
+      "Electric",
+      "Grass"
+    ]
+  },
+  {
+    "id": 100,
+    "name": "Voltorb",
+    "genus": "Ball Pokémon",
+    "types": [
+      "Electric"
+    ],
+    "short_lore": "Usually found in power plants. Easily mistaken for a Poké Ball, they have zapped many people.",
+    "evolutions": [
+      {
+        "id": 100,
+        "name": "Voltorb",
+        "stage": 1,
+        "trigger": "Base"
+      },
+      {
+        "id": 101,
+        "name": "Electrode",
+        "stage": 2,
+        "trigger": "Lv. 30"
+      }
+    ],
+    "weaknesses": [
+      "Ground"
+    ]
+  },
+  {
+    "id": 101,
+    "name": "Electrode",
+    "genus": "Ball Pokémon",
+    "types": [
+      "Electric"
+    ],
+    "short_lore": "It stores electric energy under very high pressure. It often explodes with little or no provocation.",
+    "evolutions": [
+      {
+        "id": 100,
+        "name": "Voltorb",
+        "stage": 1,
+        "trigger": "Base"
+      },
+      {
+        "id": 101,
+        "name": "Electrode",
+        "stage": 2,
+        "trigger": "Lv. 30"
+      }
+    ],
+    "weaknesses": [
+      "Ground"
+    ]
+  },
+  {
+    "id": 102,
+    "name": "Exeggcute",
+    "genus": "Egg Pokémon",
+    "types": [
+      "Grass",
+      "Psychic"
+    ],
+    "short_lore": "Often mistaken for eggs. When disturbed, they quickly gather and attack in swarms.",
+    "evolutions": [
+      {
+        "id": 102,
+        "name": "Exeggcute",
+        "stage": 1,
+        "trigger": "Base"
+      },
+      {
+        "id": 103,
+        "name": "Exeggutor",
+        "stage": 2,
+        "trigger": "Leaf Stone"
+      }
+    ],
+    "weaknesses": [
+      "Fire",
+      "Ice",
+      "Poison",
+      "Flying",
+      "Bug",
+      "Ghost"
+    ]
+  },
+  {
+    "id": 103,
+    "name": "Exeggutor",
+    "genus": "Coconut Pokémon",
+    "types": [
+      "Grass",
+      "Psychic"
+    ],
+    "short_lore": "Legend has it that on rare occasions, one of its heads will drop off and continue on as an Exeggcute.",
+    "evolutions": [
+      {
+        "id": 102,
+        "name": "Exeggcute",
+        "stage": 1,
+        "trigger": "Base"
+      },
+      {
+        "id": 103,
+        "name": "Exeggutor",
+        "stage": 2,
+        "trigger": "Leaf Stone"
+      }
+    ],
+    "weaknesses": [
+      "Fire",
+      "Ice",
+      "Poison",
+      "Flying",
+      "Bug",
+      "Ghost"
+    ]
+  },
+  {
+    "id": 104,
+    "name": "Cubone",
+    "genus": "Lonely Pokémon",
+    "types": [
+      "Ground"
+    ],
+    "short_lore": "Because it never removes its skull helmet, no one has ever seen this Pokémon's real face.",
+    "evolutions": [
+      {
+        "id": 104,
+        "name": "Cubone",
+        "stage": 1,
+        "trigger": "Base"
+      },
+      {
+        "id": 105,
+        "name": "Marowak",
+        "stage": 2,
+        "trigger": "Lv. 28"
+      }
+    ],
+    "weaknesses": [
+      "Water",
+      "Grass",
+      "Ice"
+    ]
+  },
+  {
+    "id": 105,
+    "name": "Marowak",
+    "genus": "Bone Keeper Pokémon",
+    "types": [
+      "Ground"
+    ],
+    "short_lore": "The bone it holds is its key weapon. It throws the bone skillfully like a boomerang to KO targets.",
+    "evolutions": [
+      {
+        "id": 104,
+        "name": "Cubone",
+        "stage": 1,
+        "trigger": "Base"
+      },
+      {
+        "id": 105,
+        "name": "Marowak",
+        "stage": 2,
+        "trigger": "Lv. 28"
+      }
+    ],
+    "weaknesses": [
+      "Water",
+      "Grass",
+      "Ice"
+    ]
+  },
+  {
+    "id": 106,
+    "name": "Hitmonlee",
+    "genus": "Kicking Pokémon",
+    "types": [
+      "Fighting"
+    ],
+    "short_lore": "When in a hurry, its legs lengthen progressively. It runs smoothly with extra long, loping strides.",
+    "evolutions": [
+      {
+        "id": 106,
+        "name": "Hitmonlee",
+        "stage": 1,
+        "trigger": "Base"
+      }
+    ],
+    "weaknesses": [
+      "Flying",
+      "Psychic"
+    ]
+  },
+  {
+    "id": 107,
+    "name": "Hitmonchan",
+    "genus": "Punching Pokémon",
+    "types": [
+      "Fighting"
+    ],
+    "short_lore": "While apparently doing nothing, it fires punches in lightning fast volleys that are impossible to see.",
+    "evolutions": [
+      {
+        "id": 107,
+        "name": "Hitmonchan",
+        "stage": 1,
+        "trigger": "Base"
+      }
+    ],
+    "weaknesses": [
+      "Flying",
+      "Psychic"
+    ]
+  },
+  {
+    "id": 108,
+    "name": "Lickitung",
+    "genus": "Licking Pokémon",
+    "types": [
+      "Normal"
+    ],
+    "short_lore": "Its tongue can be extended like a chameleon's. It leaves a tingling sensation when it licks enemies.",
+    "evolutions": [
+      {
+        "id": 108,
+        "name": "Lickitung",
+        "stage": 1,
+        "trigger": "Base"
+      }
+    ],
+    "weaknesses": [
+      "Fighting"
+    ]
+  },
+  {
+    "id": 109,
+    "name": "Koffing",
+    "genus": "Poison Gas Pokémon",
+    "types": [
+      "Poison"
+    ],
+    "short_lore": "Because it stores several kinds of toxic gases in its body, it is prone to exploding without warning.",
+    "evolutions": [
+      {
+        "id": 109,
+        "name": "Koffing",
+        "stage": 1,
+        "trigger": "Base"
+      },
+      {
+        "id": 110,
+        "name": "Weezing",
+        "stage": 2,
+        "trigger": "Lv. 35"
+      }
+    ],
+    "weaknesses": [
+      "Ground",
+      "Psychic"
+    ]
+  },
+  {
+    "id": 110,
+    "name": "Weezing",
+    "genus": "Poison Gas Pokémon",
+    "types": [
+      "Poison"
+    ],
+    "short_lore": "Where two kinds of poison gases meet, 2 Koffings can fuse into a Weezing over many years.",
+    "evolutions": [
+      {
+        "id": 109,
+        "name": "Koffing",
+        "stage": 1,
+        "trigger": "Base"
+      },
+      {
+        "id": 110,
+        "name": "Weezing",
+        "stage": 2,
+        "trigger": "Lv. 35"
+      }
+    ],
+    "weaknesses": [
+      "Ground",
+      "Psychic"
+    ]
+  },
+  {
+    "id": 111,
+    "name": "Rhyhorn",
+    "genus": "Spikes Pokémon",
+    "types": [
+      "Ground",
+      "Rock"
+    ],
+    "short_lore": "Its massive bones are 1,000 times harder than human bones. It can easily knock a trailer flying.",
+    "evolutions": [
+      {
+        "id": 111,
+        "name": "Rhyhorn",
+        "stage": 1,
+        "trigger": "Base"
+      },
+      {
+        "id": 112,
+        "name": "Rhydon",
+        "stage": 2,
+        "trigger": "Lv. 42"
+      }
+    ],
+    "weaknesses": [
+      "Water",
+      "Grass",
+      "Ice",
+      "Fighting",
+      "Ground"
+    ]
+  },
+  {
+    "id": 112,
+    "name": "Rhydon",
+    "genus": "Drill Pokémon",
+    "types": [
+      "Ground",
+      "Rock"
+    ],
+    "short_lore": "Protected by an armor-like hide, it is capable of living in molten lava of 3,600 degrees.",
+    "evolutions": [
+      {
+        "id": 111,
+        "name": "Rhyhorn",
+        "stage": 1,
+        "trigger": "Base"
+      },
+      {
+        "id": 112,
+        "name": "Rhydon",
+        "stage": 2,
+        "trigger": "Lv. 42"
+      }
+    ],
+    "weaknesses": [
+      "Water",
+      "Grass",
+      "Ice",
+      "Fighting",
+      "Ground"
+    ]
+  },
+  {
+    "id": 113,
+    "name": "Chansey",
+    "genus": "Egg Pokémon",
+    "types": [
+      "Normal"
+    ],
+    "short_lore": "A rare and elusive Pokémon that is said to bring happiness to those who manage to get it.",
+    "evolutions": [
+      {
+        "id": 113,
+        "name": "Chansey",
+        "stage": 1,
+        "trigger": "Base"
+      }
+    ],
+    "weaknesses": [
+      "Fighting"
+    ]
+  },
+  {
+    "id": 114,
+    "name": "Tangela",
+    "genus": "Vine Pokémon",
+    "types": [
+      "Grass"
+    ],
+    "short_lore": "The whole body is swathed with wide vines that are similar to seaweed. Its vines sway as it walks.",
+    "evolutions": [
+      {
+        "id": 114,
+        "name": "Tangela",
+        "stage": 1,
+        "trigger": "Base"
+      }
+    ],
+    "weaknesses": [
+      "Fire",
+      "Ice",
+      "Poison",
+      "Flying",
+      "Bug"
+    ]
+  },
+  {
+    "id": 115,
+    "name": "Kangaskhan",
+    "genus": "Parent Pokémon",
+    "types": [
+      "Normal"
+    ],
+    "short_lore": "The infant rarely ventures out of its mother's protective pouch until it is 3 years old.",
+    "evolutions": [
+      {
+        "id": 115,
+        "name": "Kangaskhan",
+        "stage": 1,
+        "trigger": "Base"
+      }
+    ],
+    "weaknesses": [
+      "Fighting"
+    ]
+  },
+  {
+    "id": 116,
+    "name": "Horsea",
+    "genus": "Dragon Pokémon",
+    "types": [
+      "Water"
+    ],
+    "short_lore": "Known to shoot down flying bugs with precision blasts of ink from the surface of the water.",
+    "evolutions": [
+      {
+        "id": 116,
+        "name": "Horsea",
+        "stage": 1,
+        "trigger": "Base"
+      },
+      {
+        "id": 117,
+        "name": "Seadra",
+        "stage": 2,
+        "trigger": "Lv. 32"
+      }
+    ],
+    "weaknesses": [
+      "Electric",
+      "Grass"
+    ]
+  },
+  {
+    "id": 117,
+    "name": "Seadra",
+    "genus": "Dragon Pokémon",
+    "types": [
+      "Water"
+    ],
+    "short_lore": "Capable of swimming backwards by rapidly flapping its wing-like pectoral fins and stout tail.",
+    "evolutions": [
+      {
+        "id": 116,
+        "name": "Horsea",
+        "stage": 1,
+        "trigger": "Base"
+      },
+      {
+        "id": 117,
+        "name": "Seadra",
+        "stage": 2,
+        "trigger": "Lv. 32"
+      }
+    ],
+    "weaknesses": [
+      "Electric",
+      "Grass"
+    ]
+  },
+  {
+    "id": 118,
+    "name": "Goldeen",
+    "genus": "Goldfish Pokémon",
+    "types": [
+      "Water"
+    ],
+    "short_lore": "Its tail fin billows like an elegant ballroom dress, giving it the nickname of the Water Queen.",
+    "evolutions": [
+      {
+        "id": 118,
+        "name": "Goldeen",
+        "stage": 1,
+        "trigger": "Base"
+      },
+      {
+        "id": 119,
+        "name": "Seaking",
+        "stage": 2,
+        "trigger": "Lv. 33"
+      }
+    ],
+    "weaknesses": [
+      "Electric",
+      "Grass"
+    ]
+  },
+  {
+    "id": 119,
+    "name": "Seaking",
+    "genus": "Goldfish Pokémon",
+    "types": [
+      "Water"
+    ],
+    "short_lore": "In the autumn spawning season, they can be seen swimming powerfully up rivers and creeks.",
+    "evolutions": [
+      {
+        "id": 118,
+        "name": "Goldeen",
+        "stage": 1,
+        "trigger": "Base"
+      },
+      {
+        "id": 119,
+        "name": "Seaking",
+        "stage": 2,
+        "trigger": "Lv. 33"
+      }
+    ],
+    "weaknesses": [
+      "Electric",
+      "Grass"
+    ]
+  },
+  {
+    "id": 120,
+    "name": "Staryu",
+    "genus": "Star Shape Pokémon",
+    "types": [
+      "Water"
+    ],
+    "short_lore": "An enigmatic Pokémon that can effortlessly regenerate any appendage it loses in battle.",
+    "evolutions": [
+      {
+        "id": 120,
+        "name": "Staryu",
+        "stage": 1,
+        "trigger": "Base"
+      },
+      {
+        "id": 121,
+        "name": "Starmie",
+        "stage": 2,
+        "trigger": "Water Stone"
+      }
+    ],
+    "weaknesses": [
+      "Electric",
+      "Grass"
+    ]
+  },
+  {
+    "id": 121,
+    "name": "Starmie",
+    "genus": "Mysterious Pokémon",
+    "types": [
+      "Water",
+      "Psychic"
+    ],
+    "short_lore": "Its central core glows with the seven colors of the rainbow. Some people value the core as a gem.",
+    "evolutions": [
+      {
+        "id": 120,
+        "name": "Staryu",
+        "stage": 1,
+        "trigger": "Base"
+      },
+      {
+        "id": 121,
+        "name": "Starmie",
+        "stage": 2,
+        "trigger": "Water Stone"
+      }
+    ],
+    "weaknesses": [
+      "Electric",
+      "Grass",
+      "Bug",
+      "Ghost"
+    ]
+  },
+  {
+    "id": 122,
+    "name": "Mr. Mime",
+    "genus": "Barrier Pokémon",
+    "types": [
+      "Psychic"
+    ],
+    "short_lore": "If interrupted while it is miming, it will slap around the offender with its broad hands.",
+    "evolutions": [
+      {
+        "id": 122,
+        "name": "Mr. Mime",
+        "stage": 1,
+        "trigger": "Base"
+      }
+    ],
+    "weaknesses": [
+      "Bug",
+      "Ghost"
+    ]
+  },
+  {
+    "id": 123,
+    "name": "Scyther",
+    "genus": "Mantis Pokémon",
+    "types": [
+      "Bug",
+      "Flying"
+    ],
+    "short_lore": "With ninja-like agility and speed, it can create the illusion that there is more than one.",
+    "evolutions": [
+      {
+        "id": 123,
+        "name": "Scyther",
+        "stage": 1,
+        "trigger": "Base"
+      }
+    ],
+    "weaknesses": [
+      "Fire",
+      "Electric",
+      "Ice",
+      "Flying",
+      "Rock"
+    ]
+  },
+  {
+    "id": 124,
+    "name": "Jynx",
+    "genus": "Human Shape Pokémon",
+    "types": [
+      "Ice",
+      "Psychic"
+    ],
+    "short_lore": "It seductively wiggles its hips as it walks. It can cause people to dance in unison with it.",
+    "evolutions": [
+      {
+        "id": 124,
+        "name": "Jynx",
+        "stage": 1,
+        "trigger": "Base"
+      }
+    ],
+    "weaknesses": [
+      "Fire",
+      "Bug",
+      "Rock",
+      "Ghost"
+    ]
+  },
+  {
+    "id": 125,
+    "name": "Electabuzz",
+    "genus": "Electric Pokémon",
+    "types": [
+      "Electric"
+    ],
+    "short_lore": "Normally found near power plants, they can wander away and cause major blackouts in cities.",
+    "evolutions": [
+      {
+        "id": 125,
+        "name": "Electabuzz",
+        "stage": 1,
+        "trigger": "Base"
+      }
+    ],
+    "weaknesses": [
+      "Ground"
+    ]
+  },
+  {
+    "id": 126,
+    "name": "Magmar",
+    "genus": "Spitfire Pokémon",
+    "types": [
+      "Fire"
+    ],
+    "short_lore": "Its body always burns with an orange glow that enables it to hide perfectly among flames.",
+    "evolutions": [
+      {
+        "id": 126,
+        "name": "Magmar",
+        "stage": 1,
+        "trigger": "Base"
+      }
+    ],
+    "weaknesses": [
+      "Water",
+      "Ground",
+      "Rock"
+    ]
+  },
+  {
+    "id": 127,
+    "name": "Pinsir",
+    "genus": "Stag Beetle Pokémon",
+    "types": [
+      "Bug"
+    ],
+    "short_lore": "If it fails to crush the victim in its pincers, it will swing it around and toss it hard.",
+    "evolutions": [
+      {
+        "id": 127,
+        "name": "Pinsir",
+        "stage": 1,
+        "trigger": "Base"
+      }
+    ],
+    "weaknesses": [
+      "Fire",
+      "Flying",
+      "Rock"
+    ]
+  },
+  {
+    "id": 128,
+    "name": "Tauros",
+    "genus": "Wild Bull Pokémon",
+    "types": [
+      "Normal"
+    ],
+    "short_lore": "When it targets an enemy, it charges furiously while whipping its body with its long tails.",
+    "evolutions": [
+      {
+        "id": 128,
+        "name": "Tauros",
+        "stage": 1,
+        "trigger": "Base"
+      }
+    ],
+    "weaknesses": [
+      "Fighting"
+    ]
+  },
+  {
+    "id": 129,
+    "name": "Magikarp",
+    "genus": "Fish Pokémon",
+    "types": [
+      "Water"
+    ],
+    "short_lore": "In the distant past, it was somewhat stronger than the horribly weak descendants that exist today.",
+    "evolutions": [
+      {
+        "id": 129,
+        "name": "Magikarp",
+        "stage": 1,
+        "trigger": "Base"
+      },
+      {
+        "id": 130,
+        "name": "Gyarados",
+        "stage": 2,
+        "trigger": "Lv. 20"
+      }
+    ],
+    "weaknesses": [
+      "Electric",
+      "Grass"
+    ]
+  },
+  {
+    "id": 130,
+    "name": "Gyarados",
+    "genus": "Atrocious Pokémon",
+    "types": [
+      "Water",
+      "Flying"
+    ],
+    "short_lore": "Rarely seen in the wild. Huge and vicious, it is capable of destroying entire cities in a rage.",
+    "evolutions": [
+      {
+        "id": 129,
+        "name": "Magikarp",
+        "stage": 1,
+        "trigger": "Base"
+      },
+      {
+        "id": 130,
+        "name": "Gyarados",
+        "stage": 2,
+        "trigger": "Lv. 20"
+      }
+    ],
+    "weaknesses": [
+      "Electric",
+      "Rock"
+    ]
+  },
+  {
+    "id": 131,
+    "name": "Lapras",
+    "genus": "Transport Pokémon",
+    "types": [
+      "Water",
+      "Ice"
+    ],
+    "short_lore": "A Pokémon that has been overhunted almost to extinction. It can ferry people across the water.",
+    "evolutions": [
+      {
+        "id": 131,
+        "name": "Lapras",
+        "stage": 1,
+        "trigger": "Base"
+      }
+    ],
+    "weaknesses": [
+      "Electric",
+      "Grass",
+      "Fighting",
+      "Rock"
+    ]
+  },
+  {
+    "id": 132,
+    "name": "Ditto",
+    "genus": "Transform Pokémon",
+    "types": [
+      "Normal"
+    ],
+    "short_lore": "Capable of copying an enemy's genetic code to instantly transform itself into a duplicate of the enemy.",
+    "evolutions": [
+      {
+        "id": 132,
+        "name": "Ditto",
+        "stage": 1,
+        "trigger": "Base"
+      }
+    ],
+    "weaknesses": [
+      "Fighting"
+    ]
+  },
+  {
+    "id": 133,
+    "name": "Eevee",
+    "genus": "Evolution Pokémon",
+    "types": [
+      "Normal"
+    ],
+    "short_lore": "Its genetic code is irregular. It may mutate if it is exposed to radiation from element stones.",
+    "evolutions": [
+      {
+        "id": 133,
+        "name": "Eevee",
+        "stage": 1,
+        "trigger": "Base"
+      },
+      {
+        "id": 134,
+        "name": "Vaporeon",
+        "stage": 2,
+        "trigger": "Water Stone"
+      },
+      {
+        "id": 135,
+        "name": "Jolteon",
+        "stage": 2,
+        "trigger": "Thunder Stone"
+      },
+      {
+        "id": 136,
+        "name": "Flareon",
+        "stage": 2,
+        "trigger": "Fire Stone"
+      }
+    ],
+    "weaknesses": [
+      "Fighting"
+    ]
+  },
+  {
+    "id": 134,
+    "name": "Vaporeon",
+    "genus": "Bubble Jet Pokémon",
+    "types": [
+      "Water"
+    ],
+    "short_lore": "Lives close to water. Its long tail is ridged with a fin which is often mistaken for a mermaid's.",
+    "evolutions": [
+      {
+        "id": 133,
+        "name": "Eevee",
+        "stage": 1,
+        "trigger": "Base"
+      },
+      {
+        "id": 134,
+        "name": "Vaporeon",
+        "stage": 2,
+        "trigger": "Water Stone"
+      },
+      {
+        "id": 135,
+        "name": "Jolteon",
+        "stage": 2,
+        "trigger": "Thunder Stone"
+      },
+      {
+        "id": 136,
+        "name": "Flareon",
+        "stage": 2,
+        "trigger": "Fire Stone"
+      }
+    ],
+    "weaknesses": [
+      "Electric",
+      "Grass"
+    ]
+  },
+  {
+    "id": 135,
+    "name": "Jolteon",
+    "genus": "Lightning Pokémon",
+    "types": [
+      "Electric"
+    ],
+    "short_lore": "It accumulates negative ions in the atmosphere to blast out 10,000-volt lightning bolts.",
+    "evolutions": [
+      {
+        "id": 133,
+        "name": "Eevee",
+        "stage": 1,
+        "trigger": "Base"
+      },
+      {
+        "id": 134,
+        "name": "Vaporeon",
+        "stage": 2,
+        "trigger": "Water Stone"
+      },
+      {
+        "id": 135,
+        "name": "Jolteon",
+        "stage": 2,
+        "trigger": "Thunder Stone"
+      },
+      {
+        "id": 136,
+        "name": "Flareon",
+        "stage": 2,
+        "trigger": "Fire Stone"
+      }
+    ],
+    "weaknesses": [
+      "Ground"
+    ]
+  },
+  {
+    "id": 136,
+    "name": "Flareon",
+    "genus": "Flame Pokémon",
+    "types": [
+      "Fire"
+    ],
+    "short_lore": "When storing thermal energy in its body, its temperature could soar to over 1,600 degrees.",
+    "evolutions": [
+      {
+        "id": 133,
+        "name": "Eevee",
+        "stage": 1,
+        "trigger": "Base"
+      },
+      {
+        "id": 134,
+        "name": "Vaporeon",
+        "stage": 2,
+        "trigger": "Water Stone"
+      },
+      {
+        "id": 135,
+        "name": "Jolteon",
+        "stage": 2,
+        "trigger": "Thunder Stone"
+      },
+      {
+        "id": 136,
+        "name": "Flareon",
+        "stage": 2,
+        "trigger": "Fire Stone"
+      }
+    ],
+    "weaknesses": [
+      "Water",
+      "Ground",
+      "Rock"
+    ]
+  },
+  {
+    "id": 137,
+    "name": "Porygon",
+    "genus": "Virtual Pokémon",
+    "types": [
+      "Normal"
+    ],
+    "short_lore": "A Pokémon that consists entirely of programming code. Capable of moving freely in cyberspace.",
+    "evolutions": [
+      {
+        "id": 137,
+        "name": "Porygon",
+        "stage": 1,
+        "trigger": "Base"
+      }
+    ],
+    "weaknesses": [
+      "Fighting"
+    ]
+  },
+  {
+    "id": 138,
+    "name": "Omanyte",
+    "genus": "Spiral Pokémon",
+    "types": [
+      "Rock",
+      "Water"
+    ],
+    "short_lore": "Although long extinct, in rare cases, it can be genetically resurrected from fossils.",
+    "evolutions": [
+      {
+        "id": 138,
+        "name": "Omanyte",
+        "stage": 1,
+        "trigger": "Base"
+      },
+      {
+        "id": 139,
+        "name": "Omastar",
+        "stage": 2,
+        "trigger": "Lv. 40"
+      }
+    ],
+    "weaknesses": [
+      "Electric",
+      "Grass",
+      "Fighting",
+      "Ground"
+    ]
+  },
+  {
+    "id": 139,
+    "name": "Omastar",
+    "genus": "Spiral Pokémon",
+    "types": [
+      "Rock",
+      "Water"
+    ],
+    "short_lore": "A prehistoric Pokémon that died out when its heavy shell made it impossible to catch prey.",
+    "evolutions": [
+      {
+        "id": 138,
+        "name": "Omanyte",
+        "stage": 1,
+        "trigger": "Base"
+      },
+      {
+        "id": 139,
+        "name": "Omastar",
+        "stage": 2,
+        "trigger": "Lv. 40"
+      }
+    ],
+    "weaknesses": [
+      "Electric",
+      "Grass",
+      "Fighting",
+      "Ground"
+    ]
+  },
+  {
+    "id": 140,
+    "name": "Kabuto",
+    "genus": "Shellfish Pokémon",
+    "types": [
+      "Rock",
+      "Water"
+    ],
+    "short_lore": "A Pokémon that was resurrected from a fossil found in what was once the ocean floor eons ago.",
+    "evolutions": [
+      {
+        "id": 140,
+        "name": "Kabuto",
+        "stage": 1,
+        "trigger": "Base"
+      },
+      {
+        "id": 141,
+        "name": "Kabutops",
+        "stage": 2,
+        "trigger": "Lv. 40"
+      }
+    ],
+    "weaknesses": [
+      "Electric",
+      "Grass",
+      "Fighting",
+      "Ground"
+    ]
+  },
+  {
+    "id": 141,
+    "name": "Kabutops",
+    "genus": "Shellfish Pokémon",
+    "types": [
+      "Rock",
+      "Water"
+    ],
+    "short_lore": "Its sleek shape is perfect for swimming. It slashes prey with its claws and drains the body fluids.",
+    "evolutions": [
+      {
+        "id": 140,
+        "name": "Kabuto",
+        "stage": 1,
+        "trigger": "Base"
+      },
+      {
+        "id": 141,
+        "name": "Kabutops",
+        "stage": 2,
+        "trigger": "Lv. 40"
+      }
+    ],
+    "weaknesses": [
+      "Electric",
+      "Grass",
+      "Fighting",
+      "Ground"
+    ]
+  },
+  {
+    "id": 142,
+    "name": "Aerodactyl",
+    "genus": "Fossil Pokémon",
+    "types": [
+      "Rock",
+      "Flying"
+    ],
+    "short_lore": "A ferocious, prehistoric Pokémon that goes for the enemy's throat with its serrated saw-like fangs.",
+    "evolutions": [
+      {
+        "id": 142,
+        "name": "Aerodactyl",
+        "stage": 1,
+        "trigger": "Base"
+      }
+    ],
+    "weaknesses": [
+      "Water",
+      "Electric",
+      "Ice",
+      "Rock"
+    ]
+  },
+  {
+    "id": 143,
+    "name": "Snorlax",
+    "genus": "Sleeping Pokémon",
+    "types": [
+      "Normal"
+    ],
+    "short_lore": "Very lazy. Just eats and sleeps. As its rotund bulk builds, it becomes steadily more slothful.",
+    "evolutions": [
+      {
+        "id": 143,
+        "name": "Snorlax",
+        "stage": 1,
+        "trigger": "Base"
+      }
+    ],
+    "weaknesses": [
+      "Fighting"
+    ]
+  },
+  {
+    "id": 144,
+    "name": "Articuno",
+    "genus": "Freeze Pokémon",
+    "types": [
+      "Ice",
+      "Flying"
+    ],
+    "short_lore": "A legendary bird Pokémon that is said to appear to doomed people who are lost in icy mountains.",
+    "evolutions": [
+      {
+        "id": 144,
+        "name": "Articuno",
+        "stage": 1,
+        "trigger": "Base"
+      }
+    ],
+    "weaknesses": [
+      "Fire",
+      "Electric",
+      "Rock"
+    ]
+  },
+  {
+    "id": 145,
+    "name": "Zapdos",
+    "genus": "Electric Pokémon",
+    "types": [
+      "Electric",
+      "Flying"
+    ],
+    "short_lore": "A legendary bird Pokémon that is said to appear from clouds while dropping enormous lightning bolts.",
+    "evolutions": [
+      {
+        "id": 145,
+        "name": "Zapdos",
+        "stage": 1,
+        "trigger": "Base"
+      }
+    ],
+    "weaknesses": [
+      "Ice",
+      "Rock"
+    ]
+  },
+  {
+    "id": 146,
+    "name": "Moltres",
+    "genus": "Flame Pokémon",
+    "types": [
+      "Fire",
+      "Flying"
+    ],
+    "short_lore": "Known as the legendary bird of fire. Every flap of its wings creates a dazzling flash of flames.",
+    "evolutions": [
+      {
+        "id": 146,
+        "name": "Moltres",
+        "stage": 1,
+        "trigger": "Base"
+      }
+    ],
+    "weaknesses": [
+      "Water",
+      "Electric",
+      "Rock"
+    ]
+  },
+  {
+    "id": 147,
+    "name": "Dratini",
+    "genus": "Dragon Pokémon",
+    "types": [
+      "Dragon"
+    ],
+    "short_lore": "Long considered a mythical Pokémon until recently when a small colony was found living underwater.",
+    "evolutions": [
+      {
+        "id": 147,
+        "name": "Dratini",
+        "stage": 1,
+        "trigger": "Base"
+      },
+      {
+        "id": 148,
+        "name": "Dragonair",
+        "stage": 2,
+        "trigger": "Lv. 30"
+      },
+      {
+        "id": 149,
+        "name": "Dragonite",
+        "stage": 3,
+        "trigger": "Lv. 55"
+      }
+    ],
+    "weaknesses": [
+      "Ice",
+      "Dragon"
+    ]
+  },
+  {
+    "id": 148,
+    "name": "Dragonair",
+    "genus": "Dragon Pokémon",
+    "types": [
+      "Dragon"
+    ],
+    "short_lore": "A mystical Pokémon that exudes a gentle aura. Has the ability to change climate conditions.",
+    "evolutions": [
+      {
+        "id": 147,
+        "name": "Dratini",
+        "stage": 1,
+        "trigger": "Base"
+      },
+      {
+        "id": 148,
+        "name": "Dragonair",
+        "stage": 2,
+        "trigger": "Lv. 30"
+      },
+      {
+        "id": 149,
+        "name": "Dragonite",
+        "stage": 3,
+        "trigger": "Lv. 55"
+      }
+    ],
+    "weaknesses": [
+      "Ice",
+      "Dragon"
+    ]
+  },
+  {
+    "id": 149,
+    "name": "Dragonite",
+    "genus": "Dragon Pokémon",
+    "types": [
+      "Dragon"
+    ],
+    "short_lore": "An extremely rarely seen marine Pokémon. Its intelligence is said to match that of humans.",
+    "evolutions": [
+      {
+        "id": 147,
+        "name": "Dratini",
+        "stage": 1,
+        "trigger": "Base"
+      },
+      {
+        "id": 148,
+        "name": "Dragonair",
+        "stage": 2,
+        "trigger": "Lv. 30"
+      },
+      {
+        "id": 149,
+        "name": "Dragonite",
+        "stage": 3,
+        "trigger": "Lv. 55"
+      }
+    ],
+    "weaknesses": [
+      "Ice",
+      "Dragon"
+    ]
+  },
+  {
+    "id": 150,
+    "name": "Mewtwo",
+    "genus": "Genetic Pokémon",
+    "types": [
+      "Psychic"
+    ],
+    "short_lore": "It was created by a scientist after years of horrific gene splicing and DNA engineering experiments.",
+    "evolutions": [
+      {
+        "id": 150,
+        "name": "Mewtwo",
+        "stage": 1,
+        "trigger": "Base"
+      }
+    ],
+    "weaknesses": [
+      "Bug",
+      "Ghost"
+    ]
+  },
+  {
+    "id": 151,
+    "name": "Mew",
+    "genus": "New Species Pokémon",
+    "types": [
+      "Psychic"
+    ],
+    "short_lore": "So rare that it is still said to be a mirage by many experts. Only a few people have seen it worldwide.",
+    "evolutions": [
+      {
+        "id": 151,
+        "name": "Mew",
+        "stage": 1,
+        "trigger": "Base"
+      }
+    ],
+    "weaknesses": [
+      "Bug",
+      "Ghost"
+    ]
+  }
+]
